@@ -1,0 +1,42 @@
+{
+  "character": {
+    "id": "lb-character",
+    "cover": "/lookbook/1.jpg",
+    "images": ["/lookbook/1.jpg"],
+    "index": "01",
+    "title_cn": "Jacques Wei 造型辑",
+    "title_en": "Jacques Wei Lookbook",
+    "caption_cn": "条纹衬衫叠巧克力棕丝绒裹裙，金扣、编织手拿包与尖头高跟鞋。适合通勤、法式与极简路线。",
+    "caption_en": "Striped shirt with a chocolate velvet wrap skirt, gold buckle, woven clutch and pointed pumps. For office, French and minimal looks."
+  },
+  "blogger": {
+    "id": "lb-blogger",
+    "cover": "/lookbook/2.jpg",
+    "images": ["/lookbook/2.jpg"],
+    "index": "02",
+    "title_cn": "质感肖像 Lookbook",
+    "title_en": "Texture Portrait Lookbook",
+    "caption_cn": "冷淡编辑风肖像：深色几何袖、厚底短靴与毛绒质感，适合相似身材的博主/素人日常参考。",
+    "caption_en": "Editorial portrait with patterned sleeves, chunky boots and fur texture — a body-similar everyday reference."
+  },
+  "star": {
+    "id": "lb-star",
+    "cover": "/lookbook/3.jpg",
+    "images": ["/lookbook/3.jpg"],
+    "index": "03",
+    "title_cn": "白衬衫清冷造型",
+    "title_en": "White Shirt Cool Look",
+    "caption_cn": "解开扣的白衬衫、细金饰与自然妆面。明星同款里最容易落地的极简法式底妆。",
+    "caption_en": "Open-collar white shirt, delicate gold jewelry and a natural face — the easiest celebrity-adjacent base."
+  },
+  "magazine": {
+    "id": "lb-magazine",
+    "cover": "/lookbook/4.jpg",
+    "images": ["/lookbook/4.jpg"],
+    "index": "04",
+    "title_cn": "秀场混搭造型参考",
+    "title_en": "Runway Mix Lookbook",
+    "caption_cn": "粉格大衣撞豹纹披肩、阔腿裤与厚底靴。把杂志大片拆成「一件出挑外衣 + 中性下装」。",
+    "caption_en": "Pink plaid coat, leopard stole, wide-leg trousers and lug-sole boots. Steal one statement coat over neutrals."
+  }
+}

@@ -168,6 +168,49 @@ export const fallbackProducts = [
   }
 ];
 
+export const fallbackLookbooks = {
+  character: {
+    id: "lb-character",
+    cover: "/lookbook/1.jpg",
+    images: ["/lookbook/1.jpg"],
+    index: "01",
+    title_cn: "Jacques Wei 造型辑",
+    title_en: "Jacques Wei Lookbook",
+    caption_cn: "条纹衬衫叠巧克力棕丝绒裹裙。",
+    caption_en: "Striped shirt with a chocolate velvet wrap skirt."
+  },
+  blogger: {
+    id: "lb-blogger",
+    cover: "/lookbook/2.jpg",
+    images: ["/lookbook/2.jpg"],
+    index: "02",
+    title_cn: "质感肖像 Lookbook",
+    title_en: "Texture Portrait Lookbook",
+    caption_cn: "冷淡编辑风肖像，适合相似身材参考。",
+    caption_en: "Editorial portrait for a similar-body reference."
+  },
+  star: {
+    id: "lb-star",
+    cover: "/lookbook/3.jpg",
+    images: ["/lookbook/3.jpg"],
+    index: "03",
+    title_cn: "白衬衫清冷造型",
+    title_en: "White Shirt Cool Look",
+    caption_cn: "白衬衫与细金饰。",
+    caption_en: "White shirt and delicate gold jewelry."
+  },
+  magazine: {
+    id: "lb-magazine",
+    cover: "/lookbook/4.jpg",
+    images: ["/lookbook/4.jpg"],
+    index: "04",
+    title_cn: "秀场混搭造型参考",
+    title_en: "Runway Mix Lookbook",
+    caption_cn: "粉格大衣与豹纹披肩。",
+    caption_en: "Pink plaid coat with a leopard stole."
+  }
+};
+
 export const fallbackHuangli = [
   {
     date: "2026-08-23",

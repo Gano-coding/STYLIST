@@ -1,122 +1,170 @@
 [
   {
     "id": "b001",
-    "nickname_cn": "小柚穿搭日记", "nickname_en": "YouziStyle",
-    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400",
-    "intro_cn": "162cm通勤穿搭博主，专注职场简约风格分享。",
-    "intro_en": "162cm office wear blogger focused on minimalist workplace style.",
-    "height": 162, "weight": 48,
-    "body_type_cn": "梨形", "body_type_en": "Pear",
-    "style_tags_cn": ["通勤", "极简"], "style_tags_en": ["Office", "Minimalist"],
+    "type": "blogger",
+    "nickname_cn": "Chiara Ferragni",
+    "nickname_en": "Chiara Ferragni",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Goyas_2025_-_Chiara_Ferragni_%28cropped%29.jpg/440px-Goyas_2025_-_Chiara_Ferragni_%28cropped%29.jpg",
+    "intro_cn": "意大利博主，2009 年创办时尚博客 The Blonde Salad，后成立同名鞋履与成衣品牌。",
+    "intro_en": "Italian blogger who launched The Blonde Salad in 2009 and later her namesake fashion brand.",
+    "height": 175,
+    "weight": 55,
+    "body_type_cn": "高挑沙漏",
+    "body_type_en": "Tall hourglass",
+    "style_tags_cn": ["辣妹", "法式"],
+    "style_tags_en": ["Trendy", "French"],
     "notes": [
-      { "title_cn": "周一开会穿搭", "title_en": "Monday Meeting Look", "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "likes": 1280, "url": "https://example.com/note/1" },
-      { "title_cn": "初秋西装搭配", "title_en": "Early Autumn Blazer", "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "likes": 980, "url": "https://example.com/note/2" }
+      { "title_cn": "The Blonde Salad", "title_en": "The Blonde Salad", "image": "/lookbook/4.jpg", "likes": 28700000, "url": "https://theblondesalad.com/" }
     ],
-    "related_products": ["p001", "p006"]
+    "related_products": ["p012", "p008"],
+    "source_url": "https://en.wikipedia.org/wiki/Chiara_Ferragni",
+    "source_label": "Wikipedia"
   },
   {
     "id": "b002",
-    "nickname_cn": "阿May的法式生活", "nickname_en": "MayFrenchLife",
-    "avatar": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400",
-    "intro_cn": "165cm法式风格爱好者，擅长用配饰点亮日常穿搭。",
-    "intro_en": "165cm French style enthusiast, skilled at using accessories to elevate everyday looks.",
-    "height": 165, "weight": 50,
-    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
-    "style_tags_cn": ["法式", "甜美"], "style_tags_en": ["French", "Sweet"],
+    "type": "blogger",
+    "nickname_cn": "Matilda Djerf",
+    "nickname_en": "Matilda Djerf",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Matilda_Djerf_in_2022.jpg/440px-Matilda_Djerf_in_2022.jpg",
+    "intro_cn": "瑞典造型师与创业者，与搭档创办 Djerf Avenue，代表松弛的美式休闲与亚麻质感。",
+    "intro_en": "Swedish stylist and co-founder of Djerf Avenue, known for undone American-casual linen looks.",
+    "height": 173,
+    "weight": 58,
+    "body_type_cn": "运动形",
+    "body_type_en": "Athletic",
+    "style_tags_cn": ["美式休闲", "极简"],
+    "style_tags_en": ["American Casual", "Minimalist"],
     "notes": [
-      { "title_cn": "丝巾的十种绑法", "title_en": "10 Ways to Tie a Scarf", "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400", "likes": 2100, "url": "https://example.com/note/3" },
-      { "title_cn": "半身裙穿搭指南", "title_en": "Midi Skirt Styling Guide", "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d77?w=400", "likes": 1560, "url": "https://example.com/note/4" }
+      { "title_cn": "Djerf Avenue", "title_en": "Djerf Avenue", "image": "/lookbook/2.jpg", "likes": 0, "url": "https://djerfavenue.com/" }
     ],
-    "related_products": ["p007", "p011"]
+    "related_products": ["p002", "p005"],
+    "source_url": "https://en.wikipedia.org/wiki/Matilda_Djerf",
+    "source_label": "Wikipedia"
   },
   {
     "id": "b003",
-    "nickname_cn": "运动少女阿紫", "nickname_en": "SportyAzi",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
-    "intro_cn": "170cm运动风穿搭达人，主打街头休闲混搭。",
-    "intro_en": "170cm sporty style expert specializing in street casual mix-and-match.",
-    "height": 170, "weight": 55,
-    "body_type_cn": "运动形", "body_type_en": "Athletic",
-    "style_tags_cn": ["运动", "美式休闲"], "style_tags_en": ["Sporty", "American Casual"],
+    "type": "blogger",
+    "nickname_cn": "Emma Chamberlain",
+    "nickname_en": "Emma Chamberlain",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Emma_Chamberlain_for_Chamberlain_Coffee%2C_2020_%281%29.png/440px-Emma_Chamberlain_for_Chamberlain_Coffee%2C_2020_%281%29.png",
+    "intro_cn": "美国创作者与模特，以复古球鞋、宽松层叠和街拍休闲影响了一代人的穿衣方式。",
+    "intro_en": "American creator and model whose vintage sneakers, loose layers and street-casual styling shifted a generation's dress code.",
+    "height": 165,
+    "weight": 52,
+    "body_type_cn": "长方形",
+    "body_type_en": "Rectangle",
+    "style_tags_cn": ["美式休闲", "运动"],
+    "style_tags_en": ["American Casual", "Sporty"],
     "notes": [
-      { "title_cn": "球鞋搭配牛仔裤", "title_en": "Sneakers with Denim", "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400", "likes": 1740, "url": "https://example.com/note/5" },
-      { "title_cn": "户外旅行穿搭", "title_en": "Outdoor Travel Outfit", "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400", "likes": 1320, "url": "https://example.com/note/6" }
+      { "title_cn": "Chamberlain Coffee", "title_en": "Chamberlain Coffee", "image": "/lookbook/2.jpg", "likes": 0, "url": "https://en.wikipedia.org/wiki/Emma_Chamberlain" }
     ],
-    "related_products": ["p002", "p013"]
+    "related_products": ["p013", "p002"],
+    "source_url": "https://en.wikipedia.org/wiki/Emma_Chamberlain",
+    "source_label": "Wikipedia"
   },
   {
     "id": "b004",
-    "nickname_cn": "复古猫小姐", "nickname_en": "VintageCatLady",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400",
-    "intro_cn": "158cm复古风爱好者，偏爱做旧色调与古着单品。",
-    "intro_en": "158cm vintage style lover who favors muted tones and thrifted pieces.",
-    "height": 158, "weight": 46,
-    "body_type_cn": "苹果形", "body_type_en": "Apple",
-    "style_tags_cn": ["复古", "极简"], "style_tags_en": ["Vintage", "Minimalist"],
+    "type": "blogger",
+    "nickname_cn": "Aimee Song",
+    "nickname_en": "Aimee Song",
+    "avatar": "/lookbook/3.jpg",
+    "intro_cn": "洛杉矶博主，运营 Song of Style，以法式层叠、中长裙和中性色通勤闻名。",
+    "intro_en": "Los Angeles blogger behind Song of Style, known for French layering, midi skirts and neutral commuting.",
+    "height": 160,
+    "weight": 48,
+    "body_type_cn": "梨形",
+    "body_type_en": "Pear",
+    "style_tags_cn": ["法式", "通勤"],
+    "style_tags_en": ["French", "Office"],
     "notes": [
-      { "title_cn": "古着开衫分享", "title_en": "Vintage Cardigan Share", "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "likes": 890, "url": "https://example.com/note/7" },
-      { "title_cn": "马丁靴穿搭合集", "title_en": "Combat Boots Lookbook", "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400", "likes": 1010, "url": "https://example.com/note/8" }
+      { "title_cn": "Song of Style", "title_en": "Song of Style", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://songofstyle.com/" }
     ],
-    "related_products": ["p009", "p014"]
+    "related_products": ["p007", "p014"],
+    "source_url": "https://songofstyle.com/",
+    "source_label": "Song of Style"
   },
   {
     "id": "b005",
-    "nickname_cn": "辣妹小G", "nickname_en": "TrendyG",
-    "avatar": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=400",
-    "intro_cn": "168cm辣妹风穿搭博主，热衷金属配饰与大胆色彩。",
-    "intro_en": "168cm trendy style blogger passionate about metallic accents and bold colors.",
-    "height": 168, "weight": 52,
-    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
-    "style_tags_cn": ["辣妹", "运动"], "style_tags_en": ["Trendy", "Sporty"],
+    "type": "blogger",
+    "nickname_cn": "Jenn Im",
+    "nickname_en": "Jenn Im",
+    "avatar": "/lookbook/2.jpg",
+    "intro_cn": "Clothes Encounters 创始人，韩裔美籍造型博主，擅长基础款、丹宁与轻松比例。",
+    "intro_en": "Founder of Clothes Encounters. Korean-American style blogger known for basics, denim and easy proportions.",
+    "height": 160,
+    "weight": 47,
+    "body_type_cn": "长方形",
+    "body_type_en": "Rectangle",
+    "style_tags_cn": ["极简", "美式休闲"],
+    "style_tags_en": ["Minimalist", "American Casual"],
     "notes": [
-      { "title_cn": "夜店造型分享", "title_en": "Night Out Look", "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400", "likes": 2450, "url": "https://example.com/note/9" },
-      { "title_cn": "金属耳环搭配", "title_en": "Metal Earrings Styling", "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400", "likes": 1180, "url": "https://example.com/note/10" }
+      { "title_cn": "Clothes Encounters", "title_en": "Clothes Encounters", "image": "/lookbook/3.jpg", "likes": 0, "url": "https://clothesencounters.com/" }
     ],
-    "related_products": ["p012", "p009"]
+    "related_products": ["p003", "p005"],
+    "source_url": "https://clothesencounters.com/",
+    "source_label": "Clothes Encounters"
   },
   {
     "id": "b006",
-    "nickname_cn": "职场丽人Vivian", "nickname_en": "OfficeVivian",
-    "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
-    "intro_cn": "167cm职场穿搭博主，主打高级质感通勤look。",
-    "intro_en": "167cm workplace fashion blogger focused on sophisticated office looks.",
-    "height": 167, "weight": 53,
-    "body_type_cn": "长方形", "body_type_en": "Rectangle",
-    "style_tags_cn": ["通勤", "法式"], "style_tags_en": ["Office", "French"],
+    "type": "blogger",
+    "nickname_cn": "黎贝卡的异想世界",
+    "nickname_en": "Rebecca",
+    "avatar": "/lookbook/1.jpg",
+    "intro_cn": "中国知名时尚博主，文字评测与职场通勤穿搭并重，代表理性买手式分享。",
+    "intro_en": "Well-known Chinese fashion writer whose reviews and office-commute outfits read like a buyer’s notebook.",
+    "height": 165,
+    "weight": 50,
+    "body_type_cn": "沙漏形",
+    "body_type_en": "Hourglass",
+    "style_tags_cn": ["通勤", "法式"],
+    "style_tags_en": ["Office", "French"],
     "notes": [
-      { "title_cn": "商务包穿搭", "title_en": "Business Bag Styling", "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400", "likes": 1670, "url": "https://example.com/note/11" },
-      { "title_cn": "阔腿裤搭配", "title_en": "Wide Leg Pants Outfit", "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400", "likes": 1340, "url": "https://example.com/note/12" }
+      { "title_cn": "职场评测笔记", "title_en": "Office review notes", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://baike.baidu.com/item/%E9%BB%8E%E8%B4%9D%E5%8D%A1%E7%9A%84%E5%BC%82%E6%83%B3%E4%B8%96%E7%95%8C" }
     ],
-    "related_products": ["p006", "p010"]
+    "related_products": ["p001", "p006"],
+    "source_url": "https://baike.baidu.com/item/%E9%BB%8E%E8%B4%9D%E5%8D%A1%E7%9A%84%E5%BC%82%E6%83%B3%E4%B8%96%E7%95%8C",
+    "source_label": "Baidu Baike"
   },
   {
     "id": "b007",
-    "nickname_cn": "甜心小柔", "nickname_en": "SweetRou",
-    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400",
-    "intro_cn": "160cm甜美系穿搭博主，专注约会look分享。",
-    "intro_en": "160cm sweet style blogger focused on date-night looks.",
-    "height": 160, "weight": 47,
-    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
-    "style_tags_cn": ["甜美", "法式"], "style_tags_en": ["Sweet", "French"],
+    "type": "blogger",
+    "nickname_cn": "Irene Kim",
+    "nickname_en": "Irene Kim",
+    "avatar": "/lookbook/4.jpg",
+    "intro_cn": "韩国模特与时尚意见领袖，街拍混搭大胆，常出现在时装周前排。",
+    "intro_en": "Korean model and fashion commentator known for bold street mixes and front-row fashion-week dressing.",
+    "height": 168,
+    "weight": 49,
+    "body_type_cn": "沙漏形",
+    "body_type_en": "Hourglass",
+    "style_tags_cn": ["辣妹", "通勤"],
+    "style_tags_en": ["Trendy", "Office"],
     "notes": [
-      { "title_cn": "玛丽珍鞋合集", "title_en": "Mary Jane Shoes Collection", "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "likes": 1920, "url": "https://example.com/note/13" },
-      { "title_cn": "碎花裙穿搭", "title_en": "Floral Dress Outfit", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400", "likes": 1450, "url": "https://example.com/note/14" }
+      { "title_cn": "时装周街拍", "title_en": "Fashion week street", "image": "/lookbook/4.jpg", "likes": 0, "url": "https://en.wikipedia.org/wiki/Irene_Kim" }
     ],
-    "related_products": ["p008", "p007"]
+    "related_products": ["p009", "p012"],
+    "source_url": "https://en.wikipedia.org/wiki/Irene_Kim",
+    "source_label": "Wikipedia"
   },
   {
     "id": "b008",
-    "nickname_cn": "极简女孩阿关", "nickname_en": "MinimalGuan",
-    "avatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=400",
-    "intro_cn": "163cm极简风穿搭博主，坚持基础款与低饱和色调。",
-    "intro_en": "163cm minimalist style blogger committed to basics and muted tones.",
-    "height": 163, "weight": 49,
-    "body_type_cn": "长方形", "body_type_en": "Rectangle",
-    "style_tags_cn": ["极简", "美式休闲"], "style_tags_en": ["Minimalist", "American Casual"],
+    "type": "blogger",
+    "nickname_cn": "Leonie Hanne",
+    "nickname_en": "Leonie Hanne",
+    "avatar": "/lookbook/1.jpg",
+    "intro_cn": "德国博主 Ohh Couture，以高挑比例穿西装、风衣和法式大衣见长。",
+    "intro_en": "German blogger behind Ohh Couture, known for tailoring, trenches and French coats on a tall frame.",
+    "height": 176,
+    "weight": 58,
+    "body_type_cn": "高挑长方形",
+    "body_type_en": "Tall rectangle",
+    "style_tags_cn": ["法式", "通勤"],
+    "style_tags_en": ["French", "Office"],
     "notes": [
-      { "title_cn": "基础款购物清单", "title_en": "Basics Shopping List", "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400", "likes": 1080, "url": "https://example.com/note/15" },
-      { "title_cn": "针织开衫穿搭", "title_en": "Knit Cardigan Outfit", "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "likes": 940, "url": "https://example.com/note/16" }
+      { "title_cn": "Ohh Couture", "title_en": "Ohh Couture", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://ohhcouture.com/" }
     ],
-    "related_products": ["p003", "p014"]
+    "related_products": ["p001", "p010"],
+    "source_url": "https://ohhcouture.com/",
+    "source_label": "Ohh Couture"
   }
 ]

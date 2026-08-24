@@ -53,13 +53,35 @@ export default function StylistChat({ open, onClose }) {
   const sendMessage = async (text) => {
     const trimmed = (text || "").trim();
     if (!trimmed) return;
-    setMessages((prev) => [...prev, { role: "user", text: trimmed }]);
+    setMessages((prev) => [...prev, { role: "user", text: trimmed }, { role: "bot", text: "", streaming: true }]);
     setInput("");
-    setThinking(true);
-    const reply = await getStylistReply(trimmed, lang);
     setThinking(false);
-    setMessages((prev) => [...prev, { role: "bot", text: reply }]);
-    speak(reply);
+    try {
+      const reply = await getStylistReply(trimmed, lang, messages, {
+        onDelta: (partial) => {
+          setMessages((prev) => {
+            const next = [...prev];
+            const idx = next.findLastIndex((msg) => msg.streaming);
+            if (idx >= 0) next[idx] = { ...next[idx], text: partial };
+            return next;
+          });
+        }
+      });
+      setMessages((prev) => {
+        const next = [...prev];
+        const idx = next.findLastIndex((msg) => msg.streaming);
+        if (idx >= 0) next[idx] = { role: "bot", text: reply };
+        return next;
+      });
+      speak(reply);
+    } catch (error) {
+      setMessages((prev) => prev.filter((msg) => !msg.streaming));
+      const errText =
+        error.code === "openrouter_unconfigured" || error.status === 503
+          ? t("chat_ai_unconfigured")
+          : t("chat_ai_error");
+      setMessages((prev) => [...prev, { role: "bot", text: errText }]);
+    }
   };
 
   const handleMic = () => {
@@ -136,6 +158,9 @@ export default function StylistChat({ open, onClose }) {
               }`}
             >
               {msg.text}
+              {msg.streaming && (
+                <span className="inline-block w-0.5 h-4 ml-0.5 bg-brand animate-pulse align-text-bottom" aria-hidden="true" />
+              )}
             </div>
           ))}
           {thinking && (

@@ -1,46 +1,158 @@
 [
   {
     "id": "l001",
-    "name_cn": "阿茶", "name_en": "Acha",
-    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
-    "height": 158, "weight": 52,
-    "style_tags_cn": ["复古", "文艺"], "style_tags_en": ["Retro", "Artsy"],
-    "looks": [
-      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "周末旧书店穿搭", "description_en": "Weekend bookstore look", "style_tags_cn": ["复古"], "style_tags_en": ["Retro"] }
+    "type": "local",
+    "nickname_cn": "Sincerely Jules",
+    "nickname_en": "Julie Sariñana",
+    "name_cn": "Julie Sariñana",
+    "name_en": "Julie Sariñana",
+    "avatar": "/lookbook/3.jpg",
+    "intro_cn": "洛杉矶素人出身的穿搭记录者，Sincerely Jules 以日常法式休闲和中长裙出名。",
+    "intro_en": "Los Angeles everyday dresser behind Sincerely Jules, known for French-casual days and midi skirts.",
+    "height": 165,
+    "weight": 52,
+    "body_type_cn": "沙漏形",
+    "body_type_en": "Hourglass",
+    "style_tags_cn": ["法式", "甜美"],
+    "style_tags_en": ["French", "Sweet"],
+    "notes": [
+      { "title_cn": "sincerelyjules.com", "title_en": "sincerelyjules.com", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://sincerelyjules.com/" }
     ],
-    "related_products": []
+    "looks": [
+      { "image": "/lookbook/3.jpg", "description_cn": "白衬衫日常", "description_en": "Everyday white shirt", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+    ],
+    "related_products": ["p007", "p014"],
+    "source_url": "https://sincerelyjules.com/",
+    "source_label": "Sincerely Jules"
   },
   {
     "id": "l002",
-    "name_cn": "李同", "name_en": "Li Tong",
-    "avatar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
-    "height": 175, "weight": 68,
-    "style_tags_cn": ["街头", "休闲"], "style_tags_en": ["Street", "Casual"],
-    "looks": [
-      { "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "description_cn": "滑板日穿搭", "description_en": "Skate day outfit", "style_tags_cn": ["街头"], "style_tags_en": ["Street"] }
+    "type": "local",
+    "nickname_cn": "Chriselle Lim",
+    "nickname_en": "Chriselle Lim",
+    "name_cn": "Chriselle Lim",
+    "name_en": "Chriselle Lim",
+    "avatar": "/lookbook/1.jpg",
+    "intro_cn": "从个人穿搭账号做起的造型师，通勤西装和干练裙装对小个子也很友好。",
+    "intro_en": "Stylist who started from a personal style account; office suiting and sharp dresses that work on a petite frame.",
+    "height": 163,
+    "weight": 49,
+    "body_type_cn": "梨形",
+    "body_type_en": "Pear",
+    "style_tags_cn": ["通勤", "极简"],
+    "style_tags_en": ["Office", "Minimalist"],
+    "notes": [
+      { "title_cn": "chrisellelim.com", "title_en": "chrisellelim.com", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://chrisellelim.com/" }
     ],
-    "related_products": []
+    "looks": [
+      { "image": "/lookbook/1.jpg", "description_cn": "通勤西装裙", "description_en": "Office suit dress", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] }
+    ],
+    "related_products": ["p001", "p006"],
+    "source_url": "https://chrisellelim.com/",
+    "source_label": "Chriselle Lim"
   },
   {
     "id": "l003",
-    "name_cn": "小满", "name_en": "Xiaoman",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
-    "height": 163, "weight": 50,
-    "style_tags_cn": ["甜美", "日常"], "style_tags_en": ["Sweet", "Daily"],
-    "looks": [
-      { "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400", "description_cn": "咖啡馆下午茶穿搭", "description_en": "Cafe afternoon look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] }
+    "type": "local",
+    "nickname_cn": "Camila Coelho",
+    "nickname_en": "Camila Coelho",
+    "name_cn": "Camila Coelho",
+    "name_en": "Camila Coelho",
+    "avatar": "/lookbook/2.jpg",
+    "intro_cn": "巴西裔穿搭创作者，日常分享约会裙、运动鞋混搭，身高体重接近常见都市身材。",
+    "intro_en": "Brazilian-American style creator sharing date dresses mixed with sneakers — a common city body reference.",
+    "height": 168,
+    "weight": 54,
+    "body_type_cn": "沙漏形",
+    "body_type_en": "Hourglass",
+    "style_tags_cn": ["甜美", "运动"],
+    "style_tags_en": ["Sweet", "Sporty"],
+    "notes": [
+      { "title_cn": "camilacoelho.com", "title_en": "camilacoelho.com", "image": "/lookbook/2.jpg", "likes": 0, "url": "https://camilacoelho.com/" }
     ],
-    "related_products": []
+    "looks": [
+      { "image": "/lookbook/2.jpg", "description_cn": "裙装配运动鞋", "description_en": "Dress with sneakers", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] }
+    ],
+    "related_products": ["p008", "p013"],
+    "source_url": "https://camilacoelho.com/",
+    "source_label": "Camila Coelho"
   },
   {
     "id": "l004",
-    "name_cn": "老周", "name_en": "Lao Zhou",
-    "avatar": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400",
-    "height": 170, "weight": 65,
-    "style_tags_cn": ["通勤", "极简"], "style_tags_en": ["Office", "Minimalist"],
-    "looks": [
-      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "地铁通勤穿搭", "description_en": "Metro commute look", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] }
+    "type": "local",
+    "nickname_cn": "WeWoreWhat",
+    "nickname_en": "Danielle Bernstein",
+    "name_cn": "Danielle Bernstein",
+    "name_en": "Danielle Bernstein",
+    "avatar": "/lookbook/4.jpg",
+    "intro_cn": "纽约街拍出身，把辣妹单品穿成日常：短上衣、低腰与厚底鞋。",
+    "intro_en": "New York street-style origin; turns trendy pieces into daily wear — cropped tops, low rise and platform shoes.",
+    "height": 163,
+    "weight": 52,
+    "body_type_cn": "苹果形",
+    "body_type_en": "Apple",
+    "style_tags_cn": ["辣妹", "复古"],
+    "style_tags_en": ["Trendy", "Vintage"],
+    "notes": [
+      { "title_cn": "weworewhat.com", "title_en": "weworewhat.com", "image": "/lookbook/4.jpg", "likes": 0, "url": "https://weworewhat.com/" }
     ],
-    "related_products": []
+    "looks": [
+      { "image": "/lookbook/4.jpg", "description_cn": "街头辣妹层叠", "description_en": "Street trendy layers", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+    ],
+    "related_products": ["p009", "p012"],
+    "source_url": "https://weworewhat.com/",
+    "source_label": "WeWoreWhat"
+  },
+  {
+    "id": "l005",
+    "type": "local",
+    "nickname_cn": "Gary Pepper Girl",
+    "nickname_en": "Nicole Warne",
+    "name_cn": "Nicole Warne",
+    "name_en": "Nicole Warne",
+    "avatar": "/lookbook/2.jpg",
+    "intro_cn": "澳大利亚古着博主，158cm 左右的复古裙与马丁靴比例，适合偏矮身材参考。",
+    "intro_en": "Australian vintage blogger; midi dresses and combat boots on a ~158cm frame — useful if you are petite.",
+    "height": 158,
+    "weight": 46,
+    "body_type_cn": "梨形",
+    "body_type_en": "Pear",
+    "style_tags_cn": ["复古", "甜美"],
+    "style_tags_en": ["Vintage", "Sweet"],
+    "notes": [
+      { "title_cn": "gpeppervintage", "title_en": "Gary Pepper Vintage", "image": "/lookbook/2.jpg", "likes": 0, "url": "https://www.instagram.com/gpeppervintage/" }
+    ],
+    "looks": [
+      { "image": "/lookbook/2.jpg", "description_cn": "古着裙与短靴", "description_en": "Vintage dress and boots", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
+    ],
+    "related_products": ["p009", "p011"],
+    "source_url": "https://www.instagram.com/gpeppervintage/",
+    "source_label": "Instagram"
+  },
+  {
+    "id": "l006",
+    "type": "local",
+    "nickname_cn": "Song of Style 日常",
+    "nickname_en": "Aimee Song daily",
+    "name_cn": "Aimee Song",
+    "name_en": "Aimee Song",
+    "avatar": "/lookbook/1.jpg",
+    "intro_cn": "同一人更生活化的记录向：乐福鞋、针织与直筒裤，适合 160cm 通勤参考。",
+    "intro_en": "The more everyday side of the same dresser: loafers, knits and straight pants — a 160cm commute reference.",
+    "height": 160,
+    "weight": 48,
+    "body_type_cn": "梨形",
+    "body_type_en": "Pear",
+    "style_tags_cn": ["极简", "通勤"],
+    "style_tags_en": ["Minimalist", "Office"],
+    "notes": [
+      { "title_cn": "songofstyle.com", "title_en": "songofstyle.com", "image": "/lookbook/1.jpg", "likes": 0, "url": "https://songofstyle.com/" }
+    ],
+    "looks": [
+      { "image": "/lookbook/1.jpg", "description_cn": "针织与直筒裤", "description_en": "Knit and straight pants", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] }
+    ],
+    "related_products": ["p003", "p006"],
+    "source_url": "https://songofstyle.com/",
+    "source_label": "Song of Style"
   }
 ]

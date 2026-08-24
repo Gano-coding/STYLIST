@@ -1,98 +1,138 @@
 [
   {
     "id": "s001",
-    "name_cn": "周雨彤", "name_en": "Zhou Yutong",
-    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400",
-    "height": 165, "weight": 48,
-    "style_tags_cn": ["通勤", "法式"], "style_tags_en": ["Office", "French"],
+    "name_cn": "刘诗诗",
+    "name_en": "Liu Shishi",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Liu_ShiShi_in_2024.jpg/440px-Liu_ShiShi_in_2024.jpg",
+    "height": 165,
+    "weight": 48,
+    "style_tags_cn": ["法式", "极简"],
+    "style_tags_en": ["French", "Minimalist"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "description_cn": "机场西装look", "description_en": "Airport blazer look", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] },
-      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "活动礼服造型", "description_en": "Event gown styling", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      { "image": "/lookbook/3.jpg", "description_cn": "白衬衫与细金饰的清冷机场感", "description_en": "White shirt and delicate gold, airport-cool", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] },
+      { "image": "/lookbook/1.jpg", "description_cn": "条纹衬衫叠丝绒裙的法式层叠", "description_en": "Striped shirt over velvet, French layering", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
-    "related_products": ["p001", "p010"]
+    "related_products": ["p014", "p007"],
+    "source_url": "https://en.wikipedia.org/wiki/Liu_Shishi",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s002",
-    "name_cn": "赵露思", "name_en": "Zhao Lusi",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
-    "height": 160, "weight": 45,
-    "style_tags_cn": ["甜美", "辣妹"], "style_tags_en": ["Sweet", "Trendy"],
+    "name_cn": "迪丽热巴",
+    "name_en": "Dilraba Dilmurat",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%E8%BF%AA%E9%BA%97%E7%86%B1%E5%B7%B420200802%E4%B8%8A%E6%B5%B7%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91%E6%8E%A8%E4%BB%8B%E4%BC%9A_-_3_%28cropped%29.jpg/330px-%E8%BF%AA%E9%BA%97%E7%86%B1%E5%B7%B420200802%E4%B8%8A%E6%B5%B7%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91%E6%8E%A8%E4%BB%8B%E4%BC%9A_-_3_%28cropped%29.jpg",
+    "height": 168,
+    "weight": 50,
+    "style_tags_cn": ["辣妹", "法式"],
+    "style_tags_en": ["Trendy", "French"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "description_cn": "综艺甜美造型", "description_en": "Variety show sweet look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] },
-      { "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400", "description_cn": "街拍活力造型", "description_en": "Street style energetic look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/lookbook/4.jpg", "description_cn": "杂志封面式混搭外衣", "description_en": "Magazine-cover mixed outerwear", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
+      { "image": "/lookbook/1.jpg", "description_cn": "高定感裙装与金饰", "description_en": "Couture-adjacent skirt and gold", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
-    "related_products": ["p008", "p012"]
+    "related_products": ["p012", "p008"],
+    "source_url": "https://en.wikipedia.org/wiki/Dilraba_Dilmurat",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s003",
-    "name_cn": "刘雨昕", "name_en": "Liu Yuxin",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400",
-    "height": 168, "weight": 50,
-    "style_tags_cn": ["运动", "辣妹"], "style_tags_en": ["Sporty", "Trendy"],
+    "name_cn": "刘雯",
+    "name_en": "Liu Wen",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Liu_Wen_Milan_Fashion_Week_Autumn_Winter_2019.jpg/440px-Liu_Wen_Milan_Fashion_Week_Autumn_Winter_2019.jpg",
+    "height": 176,
+    "weight": 50,
+    "style_tags_cn": ["极简", "通勤"],
+    "style_tags_en": ["Minimalist", "Office"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400", "description_cn": "舞台运动风造型", "description_en": "Stage sporty look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] },
-      { "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400", "description_cn": "潮流街拍", "description_en": "Trendy street style", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/lookbook/4.jpg", "description_cn": "米兰时装周走秀造型", "description_en": "Milan Fashion Week walk", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] },
+      { "image": "/lookbook/1.jpg", "description_cn": "利落剪裁与中性色", "description_en": "Sharp cut, neutral palette", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] }
     ],
-    "related_products": ["p009", "p013"]
+    "related_products": ["p001", "p006"],
+    "source_url": "https://en.wikipedia.org/wiki/Liu_Wen_(model)",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s004",
-    "name_cn": "谷爱凌", "name_en": "Eileen Gu",
-    "avatar": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=400",
-    "height": 172, "weight": 60,
-    "style_tags_cn": ["运动", "美式休闲"], "style_tags_en": ["Sporty", "American Casual"],
+    "name_cn": "谷爱凌",
+    "name_en": "Eileen Gu",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/%E8%B0%B7%E7%88%B1%E5%87%8C%E4%BA%8E2023-24%E8%B5%9B%E5%AD%A3%E5%9B%BD%E9%99%85%E9%9B%AA%E8%81%94U%E5%9E%8B%E5%9C%BA%E5%9C%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%91%E9%A1%B6%E7%AB%99%E6%AF%94%E8%B5%9B%E5%A4%BA%E5%86%A0.png/440px-%E8%B0%B7%E7%88%B1%E5%87%8C%E4%BA%8E2023-24%E8%B5%9B%E5%AD%A3%E5%9B%BD%E9%99%85%E9%9B%AA%E8%81%94U%E5%9E%8B%E5%9C%BA%E5%9C%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%91%E9%A1%B6%E7%AB%99%E6%AF%94%E8%B5%9B%E5%A4%BA%E5%86%A0.png",
+    "height": 170,
+    "weight": 60,
+    "style_tags_cn": ["运动", "美式休闲"],
+    "style_tags_en": ["Sporty", "American Casual"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400", "description_cn": "机场休闲造型", "description_en": "Airport casual look", "style_tags_cn": ["美式休闲"], "style_tags_en": ["American Casual"] },
-      { "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "description_cn": "运动品牌代言造型", "description_en": "Sportswear campaign look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] }
+      { "image": "/lookbook/2.jpg", "description_cn": "运动机能与休闲层叠", "description_en": "Performance mix and casual layers", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] },
+      { "image": "/lookbook/4.jpg", "description_cn": "机场厚底靴造型", "description_en": "Airport lug-sole boots", "style_tags_cn": ["美式休闲"], "style_tags_en": ["American Casual"] }
     ],
-    "related_products": ["p002", "p004"]
+    "related_products": ["p002", "p004"],
+    "source_url": "https://en.wikipedia.org/wiki/Eileen_Gu",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s005",
-    "name_cn": "刘诗诗", "name_en": "Liu Shishi",
-    "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
-    "height": 165, "weight": 49,
-    "style_tags_cn": ["法式", "极简"], "style_tags_en": ["French", "Minimalist"],
+    "name_cn": "赵露思",
+    "name_en": "Zhao Lusi",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Zhao_Lusi_in_2023_%281%29.jpg/440px-Zhao_Lusi_in_2023_%281%29.jpg",
+    "height": 160,
+    "weight": 45,
+    "style_tags_cn": ["甜美", "辣妹"],
+    "style_tags_en": ["Sweet", "Trendy"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400", "description_cn": "机场极简造型", "description_en": "Airport minimalist look", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] },
-      { "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d77?w=400", "description_cn": "活动法式造型", "description_en": "Event French look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      { "image": "/lookbook/2.jpg", "description_cn": "综艺甜美造型", "description_en": "Variety-show sweet look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] },
+      { "image": "/lookbook/3.jpg", "description_cn": "白衬衫减龄通勤", "description_en": "White-shirt youthful commute", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
     ],
-    "related_products": ["p006", "p007"]
+    "related_products": ["p008", "p012"],
+    "source_url": "https://en.wikipedia.org/wiki/Zhao_Lusi",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s006",
-    "name_cn": "杨紫", "name_en": "Yang Zi",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400",
-    "height": 166, "weight": 50,
-    "style_tags_cn": ["复古", "甜美"], "style_tags_en": ["Vintage", "Sweet"],
+    "name_cn": "Zendaya",
+    "name_en": "Zendaya",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/440px-Zendaya-byPhilipRomano.jpg",
+    "height": 178,
+    "weight": 58,
+    "style_tags_cn": ["辣妹", "复古"],
+    "style_tags_en": ["Trendy", "Vintage"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "description_cn": "复古开衫造型", "description_en": "Vintage cardigan look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400", "description_cn": "甜美裙装造型", "description_en": "Sweet dress look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] }
+      { "image": "/lookbook/4.jpg", "description_cn": "红毯与秀场的高对比造型", "description_en": "High-contrast red carpet and runway", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
+      { "image": "/lookbook/1.jpg", "description_cn": "复古层叠与金饰", "description_en": "Vintage layers and gold", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
     ],
-    "related_products": ["p014", "p011"]
+    "related_products": ["p009", "p012"],
+    "source_url": "https://en.wikipedia.org/wiki/Zendaya",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s007",
-    "name_cn": "王一博", "name_en": "Wang Yibo",
-    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400",
-    "height": 183, "weight": 68,
-    "style_tags_cn": ["运动", "复古"], "style_tags_en": ["Sporty", "Vintage"],
+    "name_cn": "Jennie",
+    "name_en": "Jennie",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/20260526_Jennie_Kim_04.jpg/440px-20260526_Jennie_Kim_04.jpg",
+    "height": 163,
+    "weight": 46,
+    "style_tags_cn": ["辣妹", "极简"],
+    "style_tags_en": ["Trendy", "Minimalist"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400", "description_cn": "机车复古造型", "description_en": "Moto vintage look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400", "description_cn": "赛道运动造型", "description_en": "Racing sporty look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] }
+      { "image": "/lookbook/3.jpg", "description_cn": "黑白极简与细链", "description_en": "Black-white minimal with a fine chain", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] },
+      { "image": "/lookbook/4.jpg", "description_cn": "Chanel 前后排街拍混搭", "description_en": "Chanel-adjacent street mix", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
     ],
-    "related_products": ["p009", "p002"]
+    "related_products": ["p012", "p009"],
+    "source_url": "https://en.wikipedia.org/wiki/Jennie_(singer)",
+    "source_label": "Wikipedia"
   },
   {
     "id": "s008",
-    "name_cn": "迪丽热巴", "name_en": "Dilraba Dilmurat",
-    "avatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=400",
-    "height": 168, "weight": 50,
-    "style_tags_cn": ["辣妹", "法式"], "style_tags_en": ["Trendy", "French"],
+    "name_cn": "周雨彤",
+    "name_en": "Zhou Yutong",
+    "avatar": "/lookbook/3.jpg",
+    "height": 165,
+    "weight": 48,
+    "style_tags_cn": ["通勤", "法式"],
+    "style_tags_en": ["Office", "French"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400", "description_cn": "杂志封面造型", "description_en": "Magazine cover look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
-      { "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "description_cn": "颁奖礼造型", "description_en": "Award ceremony look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/lookbook/1.jpg", "description_cn": "机场西装与中长裙", "description_en": "Airport blazer and midi skirt", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] },
+      { "image": "/lookbook/3.jpg", "description_cn": "白衬衫法式底妆", "description_en": "White-shirt French base", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
-    "related_products": ["p012", "p008"]
+    "related_products": ["p001", "p010"],
+    "source_url": "https://en.wikipedia.org/wiki/Zhou_Yutong",
+    "source_label": "Wikipedia"
   }
 ]

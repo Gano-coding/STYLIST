@@ -1,9 +1,4 @@
-// 占位实现（Placeholder implementation）
-// 这是熊猫造型师 Agent 的假数据回复逻辑，基于关键词匹配返回预设话术。
-// 后续接入真实大模型 API 时，只需替换 getStylistReply 函数内部的实现
-// （例如改为调用后端 LLM 接口），保持函数签名
-// `export async function getStylistReply(text, lang)` 返回 Promise<string> 不变，
-// 调用方组件无需任何改动。
+import { callAiStream, extractPartialAnalysis, stripThinkTags } from "./aiClient";
 
 const groups = [
   {
@@ -133,21 +128,99 @@ const fallbacks = {
   ]
 };
 
-export async function getStylistReply(text, lang = "zh") {
+function keywordReply(text, lang = "zh") {
   const normalized = (text || "").toLowerCase();
-  await new Promise((resolve) => setTimeout(resolve, 500 + Math.random() * 400));
-
   const matched = groups.find((group) => group.keywords.some((k) => normalized.includes(k.toLowerCase())));
   if (matched) {
     const pool = matched[lang] || matched.zh;
     return pool[Math.floor(Math.random() * pool.length)];
   }
-
   const pool = fallbacks[lang] || fallbacks.zh;
   return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function toChatMessages(history, text) {
+  const messages = Array.isArray(history)
+    ? history
+        .filter((msg) => msg?.text && !msg.streaming)
+        .map((msg) => ({
+          role: msg.role === "bot" ? "assistant" : "user",
+          content: msg.text
+        }))
+    : [];
+  messages.push({ role: "user", content: text });
+  return messages;
+}
+
+export async function getStylistReply(text, lang = "zh", history = [], { onDelta } = {}) {
+  try {
+    const { text: reply } = await callAiStream(
+      {
+        mode: "chat",
+        lang,
+        messages: toChatMessages(history, text)
+      },
+      {
+        onDelta: (full) => onDelta?.(stripThinkTags(full))
+      }
+    );
+    return stripThinkTags(reply);
+  } catch (error) {
+    if (error.code === "openrouter_unconfigured" || error.status === 503) {
+      throw error;
+    }
+    return keywordReply(text, lang);
+  }
+}
+
+export function parseJsonObject(text) {
+  const trimmed = String(text || "").trim();
+  const fenced = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/);
+  const raw = fenced ? fenced[1].trim() : trimmed;
+  const start = raw.indexOf("{");
+  const end = raw.lastIndexOf("}");
+  if (start === -1 || end === -1) {
+    throw new Error("no_json");
+  }
+  return JSON.parse(raw.slice(start, end + 1));
+}
+
+export async function analyzeQuizResult({ quiz, matches, lang = "zh" }, { onDelta } = {}) {
+  const { text } = await callAiStream(
+    {
+      mode: "analyze",
+      lang,
+      quiz,
+      matches
+    },
+    {
+      onDelta: (full) => onDelta?.(stripThinkTags(full))
+    }
+  );
+  return stripThinkTags(text);
+}
+
+export async function matchQuizCatalog({ quiz, catalog, lang = "zh" }, { onDelta } = {}) {
+  const { text } = await callAiStream(
+    {
+      mode: "match",
+      lang,
+      quiz,
+      catalog
+    },
+    {
+      onDelta: (raw) => {
+        const partial = extractPartialAnalysis(raw);
+        onDelta?.(partial || stripThinkTags(raw), raw);
+      }
+    }
+  );
+  return parseJsonObject(stripThinkTags(text));
 }
 
 export const quickReplies = {
   zh: ["今天穿什么", "约会穿搭", "黑色配什么颜色"],
   en: ["What to wear today", "Date outfit ideas", "What goes with black"]
 };
+
+export { stripThinkTags, extractPartialAnalysis };
