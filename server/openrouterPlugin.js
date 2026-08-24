@@ -176,12 +176,6 @@ async function handleAiRequest(req, res, env) {
       return;
     }
 
-    const reasoningTokens =
-      data?.usage?.completion_tokens_details?.reasoning_tokens ??
-      data?.usage?.reasoning_tokens ??
-      0;
-    console.log("[openrouter] reasoning_tokens", reasoningTokens);
-
     const text = extractModelText(data?.choices?.[0]?.message);
     if (!text) {
       sendJson(res, 502, { error: "empty_model_response" });
