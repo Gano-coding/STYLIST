@@ -1,0 +1,74 @@
+[
+  {
+    "id": "m001",
+    "magazine_cn": "时尚芭莎", "magazine_en": "Harper's Bazaar",
+    "year": 2026, "season_cn": "春季", "season_en": "Spring",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400",
+    "style_tags_cn": ["法式", "极简"], "style_tags_en": ["French", "Minimalist"],
+    "scenes_cn": ["都市街拍"], "scenes_en": ["Urban Street"],
+    "source_url": "https://example.com/magazine/1"
+  },
+  {
+    "id": "m002",
+    "magazine_cn": "VOGUE服饰与美容", "magazine_en": "Vogue China",
+    "year": 2026, "season_cn": "夏季", "season_en": "Summer",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400",
+    "style_tags_cn": ["辣妹", "运动"], "style_tags_en": ["Trendy", "Sporty"],
+    "scenes_cn": ["海滨度假"], "scenes_en": ["Seaside Vacation"],
+    "source_url": "https://example.com/magazine/2"
+  },
+  {
+    "id": "m003",
+    "magazine_cn": "ELLE她", "magazine_en": "ELLE China",
+    "year": 2026, "season_cn": "秋季", "season_en": "Autumn",
+    "image": "https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=400",
+    "style_tags_cn": ["复古", "通勤"], "style_tags_en": ["Vintage", "Office"],
+    "scenes_cn": ["城市办公室"], "scenes_en": ["City Office"],
+    "source_url": "https://example.com/magazine/3"
+  },
+  {
+    "id": "m004",
+    "magazine_cn": "COSMOPOLITAN 世界时装之苑", "magazine_en": "Cosmopolitan China",
+    "year": 2026, "season_cn": "冬季", "season_en": "Winter",
+    "image": "https://images.unsplash.com/photo-1485125639709-a60c3a500bf1?w=400",
+    "style_tags_cn": ["甜美", "法式"], "style_tags_en": ["Sweet", "French"],
+    "scenes_cn": ["圣诞派对"], "scenes_en": ["Christmas Party"],
+    "source_url": "https://example.com/magazine/4"
+  },
+  {
+    "id": "m005",
+    "magazine_cn": "嘉人 Marie Claire", "magazine_en": "Marie Claire China",
+    "year": 2026, "season_cn": "春季", "season_en": "Spring",
+    "image": "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=400",
+    "style_tags_cn": ["极简", "通勤"], "style_tags_en": ["Minimalist", "Office"],
+    "scenes_cn": ["商务晚宴"], "scenes_en": ["Business Dinner"],
+    "source_url": "https://example.com/magazine/5"
+  },
+  {
+    "id": "m006",
+    "magazine_cn": "红秀GRAZIA", "magazine_en": "Grazia China",
+    "year": 2026, "season_cn": "夏季", "season_en": "Summer",
+    "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=400",
+    "style_tags_cn": ["美式休闲", "运动"], "style_tags_en": ["American Casual", "Sporty"],
+    "scenes_cn": ["公园野餐"], "scenes_en": ["Park Picnic"],
+    "source_url": "https://example.com/magazine/6"
+  },
+  {
+    "id": "m007",
+    "magazine_cn": "InStyle 优家画报", "magazine_en": "InStyle China",
+    "year": 2026, "season_cn": "秋季", "season_en": "Autumn",
+    "image": "https://images.unsplash.com/photo-1521577352947-9bb58764b69a?w=400",
+    "style_tags_cn": ["复古", "法式"], "style_tags_en": ["Vintage", "French"],
+    "scenes_cn": ["艺术展览"], "scenes_en": ["Art Exhibition"],
+    "source_url": "https://example.com/magazine/7"
+  },
+  {
+    "id": "m008",
+    "magazine_cn": "时装 L'OFFICIEL", "magazine_en": "L'Officiel China",
+    "year": 2026, "season_cn": "冬季", "season_en": "Winter",
+    "image": "https://images.unsplash.com/photo-1516726817505-f5ed825624d8?w=400",
+    "style_tags_cn": ["辣妹", "极简"], "style_tags_en": ["Trendy", "Minimalist"],
+    "scenes_cn": ["夜间派对"], "scenes_en": ["Night Party"],
+    "source_url": "https://example.com/magazine/8"
+  }
+]

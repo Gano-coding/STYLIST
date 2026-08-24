@@ -1,0 +1,307 @@
+@import "tailwindcss";
+
+@theme {
+  /* ——— Riso ink palette ——— */
+  --color-brand: #2B4BD7;        /* riso blue */
+  --color-brand-hover: #1F3BB5;
+  --color-brand-dark: #172D94;
+  --color-accent: #FF48B0;       /* fluorescent pink */
+  --color-bg-base: #F6F0E1;      /* warm cream paper */
+  --color-bg-dark: #221E46;      /* navy ink */
+  --color-card-white: #FBF6E9;   /* lighter paper card */
+  --color-text-primary: #2A2440; /* near-black ink */
+  --color-text-secondary: #7A6F58;
+  --color-border-soft: #E2D9C2;
+
+  --color-riso-pink: #FF48B0;
+  --color-riso-orange: #FF6B4A;
+  --color-riso-yellow: #FFE14D;
+  --color-riso-blue: #2B4BD7;
+  --color-riso-teal: #00A987;
+  --color-riso-navy: #221E46;
+  --color-riso-paper: #F6F0E1;
+
+  /* ——— Almanac palette ——— */
+  --color-almanac-red: #B03A2E;
+  --color-almanac-red-deep: #8E2B21;
+  --color-almanac-paper: #F6ECCB;
+  --color-almanac-ink: #2B2320;
+  --color-almanac-gold: #E8C87A;
+  --color-almanac-green: #2F6B3A;
+
+  --font-display: "LXGW WenKai", "Ma Shan Zheng", "ZCOOL XiaoWei", "Noto Serif SC", serif;
+  --font-inter: "LXGW WenKai", "Noto Serif SC", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-noto-sc: "LXGW WenKai", "Noto Serif SC", serif;
+  --font-brush: "LXGW WenKai", "Ma Shan Zheng", serif;
+  --font-youyuan: "YouYuan", "幼圆", "Yuanti SC", "Yuanti TC", "LXGW WenKai", sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: "MiSans", "LXGW WenKai", "Noto Serif SC", sans-serif;
+}
+
+.container-max {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+/* ——— paper texture ——— */
+.riso-paper {
+  background-color: var(--color-riso-paper);
+  background-image: radial-gradient(circle, rgba(34, 30, 70, 0.05) 1px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+
+/* ——— halftone dots ——— */
+.riso-halftone {
+  background-image: radial-gradient(circle, rgba(34, 30, 70, 0.22) 1px, transparent 1.5px);
+  background-size: 7px 7px;
+}
+
+.riso-halftone--pink {
+  background-image: radial-gradient(circle, rgba(255, 72, 176, 0.5) 1px, transparent 1.6px);
+  background-size: 6px 6px;
+}
+
+.riso-dots {
+  background-image: radial-gradient(var(--color-text-primary) 1px, transparent 1.5px);
+  background-size: 10px 10px;
+  opacity: 0.06;
+}
+
+/* ——— grain overlay ——— */
+.riso-grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* ——— cards ——— */
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(34, 30, 70, 0.1);
+}
+
+.card-interactive {
+  border: 1px solid transparent;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(43, 75, 215, 0.22);
+  border-color: var(--color-brand);
+}
+
+/* ——— riso offset-frame card (misregistration) ——— */
+.riso-card {
+  background: var(--color-card-white);
+  border: 2px solid var(--color-riso-navy);
+  box-shadow: 4px 4px 0 var(--color-riso-pink), 8px 8px 0 var(--color-riso-blue);
+}
+
+/* ——— misregistered typography ——— */
+.riso-heading {
+  text-shadow: 2px 0 0 var(--color-riso-pink), -2px 0 0 var(--color-riso-teal);
+}
+
+.riso-shadow-text {
+  text-shadow: 2px 2px 0 var(--color-riso-yellow), -2px -2px 0 var(--color-riso-pink);
+}
+
+/* ——— buttons ——— */
+.btn-press {
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.btn-press:hover {
+  transform: translateY(-1px);
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+.btn-press:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ——— chat message entrance (150ms ease-out, interruptible) ——— */
+@keyframes msg-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.msg-enter {
+  animation: msg-in 0.18s ease-out both;
+}
+
+/* ——— 嘟嘟名字用幼圆体 ——— */
+.font-youyuan {
+  font-family: var(--font-youyuan);
+}
+
+/* ——— 老黄历撕页质感 ——— */
+.almanac {
+  position: relative;
+  background-color: var(--color-almanac-paper);
+  background-image:
+    radial-gradient(rgba(43, 35, 32, 0.06) 1px, transparent 1px),
+    linear-gradient(rgba(176, 58, 46, 0.04), rgba(176, 58, 46, 0.04));
+  background-size: 5px 5px, 100% 100%;
+  border: 2px solid var(--color-almanac-red);
+  box-shadow:
+    inset 0 0 0 3px var(--color-almanac-paper),
+    inset 0 0 0 4px var(--color-almanac-red),
+    5px 5px 0 rgba(142, 43, 33, 0.25);
+  color: var(--color-almanac-ink);
+  overflow: hidden;
+}
+
+/* 顶部红条幅 */
+.almanac-strip {
+  background: linear-gradient(180deg, var(--color-almanac-red), var(--color-almanac-red-deep));
+  color: var(--color-almanac-gold);
+  font-family: "LXGW WenKai", serif;
+  letter-spacing: 0.5em;
+  text-align: center;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-bottom: 2px solid var(--color-almanac-gold);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* 大日数 */
+.almanac-daynum {
+  font-family: "LXGW WenKai", serif;
+  font-size: clamp(64px, 12vw, 110px);
+  line-height: 1;
+  color: var(--color-almanac-red);
+  text-shadow: 2px 2px 0 rgba(43, 35, 32, 0.15);
+}
+
+/* 宜/忌 圆印章 */
+.almanac-yiji-stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  font-family: "LXGW WenKai", serif;
+  font-size: 20px;
+  color: #FFF8E7;
+  flex-shrink: 0;
+}
+
+.almanac-yiji-stamp.yi {
+  background: var(--color-almanac-red);
+  box-shadow: 1px 1px 0 rgba(43, 35, 32, 0.3);
+}
+
+.almanac-yiji-stamp.ji {
+  background: var(--color-almanac-ink);
+  box-shadow: 1px 1px 0 rgba(43, 35, 32, 0.3);
+}
+
+/* 角落红印章「吉」 */
+.almanac-seal {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  width: 52px;
+  height: 52px;
+  background: var(--color-almanac-red);
+  color: #FFF8E7;
+  font-family: "Ma Shan Zheng", "LXGW WenKai", serif;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transform: rotate(-8deg);
+  opacity: 0.85;
+  box-shadow: inset 0 0 0 2px rgba(255, 248, 231, 0.6);
+  pointer-events: none;
+}
+
+/* 黄历内分隔虚线 */
+.almanac-divider {
+  border-top: 1px dashed rgba(142, 43, 33, 0.5);
+}
+
+/* ——— signature moment: 嘟嘟蘸墨思考三点 ——— */
+@keyframes ink-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-5px); opacity: 1; }
+}
+
+.ink-dots {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.ink-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  animation: ink-dot 1s ease-in-out infinite;
+}
+
+.ink-dots span:nth-child(1) { background: var(--color-riso-pink); animation-delay: 0s; }
+.ink-dots span:nth-child(2) { background: var(--color-riso-blue); animation-delay: 0.15s; }
+.ink-dots span:nth-child(3) { background: var(--color-riso-orange, #FF6B4A); animation-delay: 0.3s; }
+
+.btn-riso {
+  border: 2px solid var(--color-riso-navy);
+  box-shadow: 3px 3px 0 var(--color-riso-navy);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ——— print registration mark (⊕ crosshair) ——— */
+.riso-regmark {
+  width: 22px;
+  height: 22px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23221E46' stroke-width='1.5'%3E%3Ccircle cx='12' cy='12' r='7'/%3E%3Cpath d='M12 1v22M1 12h22'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.55;
+}
+
+/* ——— print colophon strip (zine imprint) ——— */
+.riso-colophon {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--color-riso-navy);
+  border-top: 1.5px dashed var(--color-riso-navy);
+  opacity: 0.75;
+}
+
+/* ——— a11y: visible focus & reduced motion ——— */
+:focus-visible {
+  outline: 2px solid var(--color-riso-blue);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
