@@ -1,23 +1,32 @@
 import { useEffect, useState } from "react";
 import { useApp } from "../context/AppContext";
 import ColorPatternIcon from "../components/ColorPatternIcon";
-import { getColorHex, getTodayHuangli } from "../utils/huangli";
-import { fallbackHuangli } from "../data/fallback";
+import LookbookModal from "../components/LookbookModal";
+import { getColorHex, getTodayHuangli, getAvoidReason } from "../utils/huangli";
+import { buildHuangliLookbook, saveLookbookItem } from "../utils/lookbookGenerator";
+import { fallbackHuangli, fallbackProducts } from "../data/fallback";
 
 export default function Huangli() {
   const { t, lang, showToast } = useApp();
   const [huangliList, setHuangliList] = useState([]);
+  const [products, setProducts] = useState([]);
   const [loaded, setLoaded] = useState(false);
+  const [zine, setZine] = useState(null);
+  const [zineSaved, setZineSaved] = useState(false);
 
   useEffect(() => {
-    fetch("/data/huangli.json")
-      .then((res) => (res.ok ? res.json() : Promise.reject()))
-      .then((data) => {
-        setHuangliList(data);
+    Promise.all([
+      fetch("/data/huangli.json").then((res) => (res.ok ? res.json() : Promise.reject())),
+      fetch("/data/products.json").then((res) => (res.ok ? res.json() : Promise.reject()))
+    ])
+      .then(([huangliData, productsData]) => {
+        setHuangliList(huangliData);
+        setProducts(productsData);
         setLoaded(true);
       })
       .catch(() => {
         setHuangliList(fallbackHuangli);
+        setProducts(fallbackProducts);
         setLoaded(true);
         showToast(t("load_error"));
       });
@@ -133,12 +142,15 @@ export default function Huangli() {
                 <div className="flex gap-4">
                   {(today.avoid_colors || []).map((color, i) => (
                     <div key={color} className="flex flex-col items-center gap-1">
-                      <span className="relative inline-block">
+                      <span className="relative inline-block group">
                         <span className="block opacity-50 grayscale-[0.4]">
                           <ColorPatternIcon color={getColorHex(color)} index={today.dayNum + i + 3} size={44} />
                         </span>
                         <span className="absolute inset-0 flex items-center" aria-hidden="true">
                           <span className="w-full h-[2px] bg-almanac-red/80 rotate-45" />
+                        </span>
+                        <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-[220px] whitespace-normal bg-almanac-paper border border-almanac-red text-almanac-ink text-xs leading-relaxed px-2.5 py-1.5 shadow-[2px_2px_0_rgba(142,43,33,0.25)] opacity-0 group-hover:opacity-100 transition-opacity duration-150 z-20">
+                          {getAvoidReason(color, today.day_wuxing, lang)}
                         </span>
                       </span>
                       <span className="text-xs text-almanac-ink/50">{color}</span>
@@ -152,6 +164,21 @@ export default function Huangli() {
           </div>
 
           <span className="almanac-seal" aria-hidden="true">吉</span>
+        </div>
+      )}
+
+      {today && (
+        <div className="flex justify-center">
+          <button
+            type="button"
+            onClick={() => {
+              setZine(buildHuangliLookbook({ today, products }));
+              setZineSaved(false);
+            }}
+            className="bg-accent text-white rounded-lg px-6 py-3 font-medium transition-colors btn-press hover:bg-accent/90"
+          >
+            {t("generate_lookbook")}
+          </button>
         </div>
       )}
 
@@ -193,6 +220,19 @@ export default function Huangli() {
       </div>
 
       <p className="text-center text-xs text-text-secondary">{t("reference_only")}</p>
+
+      {zine && (
+        <LookbookModal
+          lookbook={zine}
+          saved={zineSaved}
+          onClose={() => setZine(null)}
+          onSave={async () => {
+            await saveLookbookItem(zine);
+            setZineSaved(true);
+            showToast(t("saved_to_lookbook"));
+          }}
+        />
+      )}
     </div>
   );
 }

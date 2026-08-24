@@ -31,7 +31,7 @@ function fetchWithFallback(url, fallback) {
     .catch(() => fallback);
 }
 
-export default function SimilarTaSection() {
+export default function SimilarTaSection({ compact = false }) {
   const { t, showToast } = useApp();
   const [activeTab, setActiveTab] = useState("star");
   const [data, setData] = useState({ star: [], blogger: [], local: [], character: [] });
@@ -94,12 +94,14 @@ export default function SimilarTaSection() {
   };
 
   return (
-    <section className="container-max px-4 py-12">
-      <h2 className="font-display text-2xl font-bold text-riso-navy riso-shadow-text mb-6 inline-block">
-        {t("similar_ta_title")}
-      </h2>
+    <section className={compact ? "" : "container-max px-4 py-12"}>
+      {!compact && (
+        <h2 className="font-display text-2xl font-bold text-riso-navy riso-shadow-text mb-6 inline-block">
+          {t("similar_ta_title")}
+        </h2>
+      )}
 
-      <div className="flex gap-2 mb-6 flex-wrap" role="tablist">
+      <div className={`flex gap-2 flex-wrap ${compact ? "mb-4" : "mb-6"}`} role="tablist">
         {TABS.map((tab) => (
           <button
             key={tab.key}

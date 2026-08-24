@@ -6,12 +6,33 @@ function countStyleOverlap(userStyles, product) {
   }, 0);
 }
 
-export function recommendProducts(userStyles, products, limit = 5) {
+function countKeywordHits(text, keywords) {
+  if (!text || !Array.isArray(keywords)) return 0;
+  return keywords.reduce((count, keyword) => (keyword && text.includes(keyword) ? count + 1 : count), 0);
+}
+
+function countColorOverlap(colorTags, colors) {
+  if (!Array.isArray(colorTags) || !Array.isArray(colors)) return 0;
+  return colorTags.reduce((count, color) => (colors.includes(color) ? count + 1 : count), 0);
+}
+
+/**
+ * 商品推荐：风格标签为基础分，知识库上下文（体型/季型/风格核心单品）做加减分。
+ * kbCtx 来自 buildProductKnowledgeCtx，字段均为中文词表，与 title_cn / color_tags 匹配。
+ */
+export function recommendProducts(userStyles, products, limit = 5, kbCtx = null) {
   if (!Array.isArray(products) || products.length === 0) return [];
   const styles = Array.isArray(userStyles) ? userStyles : [];
   const scored = products.map((product) => {
     let score = countStyleOverlap(styles, product) * 20;
     if (product.is_domestic) score += 10;
+    if (kbCtx) {
+      score += countKeywordHits(product.title_cn, kbCtx.recommendItems) * 10;
+      score += countKeywordHits(product.title_cn, kbCtx.coreItems) * 8;
+      score -= countKeywordHits(product.title_cn, kbCtx.avoidItems) * 20;
+      score += countColorOverlap(product.color_tags, kbCtx.suitableColors) * 10;
+      score -= countColorOverlap(product.color_tags, kbCtx.avoidColors) * 15;
+    }
     return { ...product, score };
   });
   return scored.sort((a, b) => b.score - a.score).slice(0, limit);

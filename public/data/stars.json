@@ -2,96 +2,96 @@
   {
     "id": "s001",
     "name_cn": "周雨彤", "name_en": "Zhou Yutong",
-    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400",
+    "avatar": "/images/stars/s001-zhouyutong-avatar.jpg",
     "height": 165, "weight": 48,
-    "style_tags_cn": ["通勤", "法式"], "style_tags_en": ["Office", "French"],
+    "style_tags_cn": ["静奢风", "法式"], "style_tags_en": ["Quiet Luxury", "French"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "description_cn": "机场西装look", "description_en": "Airport blazer look", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] },
-      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "活动礼服造型", "description_en": "Event gown styling", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      { "image": "/images/stars/s001-zhouyutong-look1.jpg", "description_cn": "活动金色礼服造型", "description_en": "Gold gown event look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
+      { "image": "/images/stars/s001-zhouyutong-look2.jpg", "description_cn": "贝雷帽复古造型", "description_en": "Beret vintage look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
     "related_products": ["p001", "p010"]
   },
   {
     "id": "s002",
     "name_cn": "赵露思", "name_en": "Zhao Lusi",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
+    "avatar": "/images/stars/s002-zhaolusi-avatar.jpg",
     "height": 160, "weight": 45,
-    "style_tags_cn": ["甜美", "辣妹"], "style_tags_en": ["Sweet", "Trendy"],
+    "style_tags_cn": ["芭蕾甜妹", "辣妹"], "style_tags_en": ["Balletcore", "Trendy"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "description_cn": "综艺甜美造型", "description_en": "Variety show sweet look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] },
-      { "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400", "description_cn": "街拍活力造型", "description_en": "Street style energetic look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/images/stars/s002-zhaolusi-look1.jpg", "description_cn": "黑色亮片裙造型", "description_en": "Black sequin dress look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
+      { "image": "/images/stars/s002-zhaolusi-look2.jpg", "description_cn": "户外蝴蝶结造型", "description_en": "Outdoor bow look", "style_tags_cn": ["芭蕾甜妹"], "style_tags_en": ["Balletcore"] }
     ],
     "related_products": ["p008", "p012"]
   },
   {
     "id": "s003",
     "name_cn": "刘雨昕", "name_en": "Liu Yuxin",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400",
+    "avatar": "/images/stars/s003-liuyuxin-avatar.jpg",
     "height": 168, "weight": 50,
-    "style_tags_cn": ["运动", "辣妹"], "style_tags_en": ["Sporty", "Trendy"],
+    "style_tags_cn": ["复古运动", "辣妹"], "style_tags_en": ["Retro Sporty", "Trendy"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400", "description_cn": "舞台运动风造型", "description_en": "Stage sporty look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] },
-      { "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400", "description_cn": "潮流街拍", "description_en": "Trendy street style", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/images/stars/s003-liuyuxin-look1.jpg", "description_cn": "射箭运动造型", "description_en": "Archery sporty look", "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"] },
+      { "image": "/images/stars/s003-liuyuxin-look2.jpg", "description_cn": "舞台流苏外套造型", "description_en": "Stage fringed jacket look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
     ],
     "related_products": ["p009", "p013"]
   },
   {
     "id": "s004",
     "name_cn": "谷爱凌", "name_en": "Eileen Gu",
-    "avatar": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=400",
+    "avatar": "/images/stars/s004-guailing-avatar.jpg",
     "height": 172, "weight": 60,
-    "style_tags_cn": ["运动", "美式休闲"], "style_tags_en": ["Sporty", "American Casual"],
+    "style_tags_cn": ["复古运动", "松弛感"], "style_tags_en": ["Retro Sporty", "Effortless"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400", "description_cn": "机场休闲造型", "description_en": "Airport casual look", "style_tags_cn": ["美式休闲"], "style_tags_en": ["American Casual"] },
-      { "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "description_cn": "运动品牌代言造型", "description_en": "Sportswear campaign look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] }
+      { "image": "/images/stars/s004-guailing-look1.jpg", "description_cn": "冬奥领奖造型", "description_en": "Olympic podium look", "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"] },
+      { "image": "/images/stars/s004-guailing-look2.jpg", "description_cn": "巴黎看秀造型", "description_en": "Paris fashion show look", "style_tags_cn": ["松弛感"], "style_tags_en": ["Effortless"] }
     ],
     "related_products": ["p002", "p004"]
   },
   {
     "id": "s005",
     "name_cn": "刘诗诗", "name_en": "Liu Shishi",
-    "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
+    "avatar": "/images/stars/s005-liushishi-avatar.jpg",
     "height": 165, "weight": 49,
-    "style_tags_cn": ["法式", "极简"], "style_tags_en": ["French", "Minimalist"],
+    "style_tags_cn": ["法式", "格雷系"], "style_tags_en": ["French", "Grey Core"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400", "description_cn": "机场极简造型", "description_en": "Airport minimalist look", "style_tags_cn": ["极简"], "style_tags_en": ["Minimalist"] },
-      { "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d77?w=400", "description_cn": "活动法式造型", "description_en": "Event French look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      { "image": "/images/stars/s005-liushishi-look1.jpg", "description_cn": "软呢帽法式造型", "description_en": "Tweed hat French look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
+      { "image": "/images/stars/s005-liushishi-look2.jpg", "description_cn": "露肩黑裙活动造型", "description_en": "Off-shoulder black dress look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
     "related_products": ["p006", "p007"]
   },
   {
     "id": "s006",
     "name_cn": "杨紫", "name_en": "Yang Zi",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400",
+    "avatar": "/images/stars/s006-yangzi-avatar.jpg",
     "height": 166, "weight": 50,
-    "style_tags_cn": ["复古", "甜美"], "style_tags_en": ["Vintage", "Sweet"],
+    "style_tags_cn": ["复古", "芭蕾甜妹"], "style_tags_en": ["Vintage", "Balletcore"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "description_cn": "复古开衫造型", "description_en": "Vintage cardigan look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400", "description_cn": "甜美裙装造型", "description_en": "Sweet dress look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] }
+      { "image": "/images/stars/s006-yangzi-look1.jpg", "description_cn": "牛仔外套综艺造型", "description_en": "Denim jacket variety look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
+      { "image": "/images/stars/s006-yangzi-look2.jpg", "description_cn": "胸针黑西装造型", "description_en": "Pinned black blazer look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
     ],
     "related_products": ["p014", "p011"]
   },
   {
     "id": "s007",
     "name_cn": "王一博", "name_en": "Wang Yibo",
-    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400",
+    "avatar": "/images/stars/s007-wangyibo-avatar.jpg",
     "height": 183, "weight": 68,
-    "style_tags_cn": ["运动", "复古"], "style_tags_en": ["Sporty", "Vintage"],
+    "style_tags_cn": ["复古运动", "复古"], "style_tags_en": ["Retro Sporty", "Vintage"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400", "description_cn": "机车复古造型", "description_en": "Moto vintage look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400", "description_cn": "赛道运动造型", "description_en": "Racing sporty look", "style_tags_cn": ["运动"], "style_tags_en": ["Sporty"] }
+      { "image": "/images/stars/s007-wangyibo-look1.jpg", "description_cn": "格纹西装造型", "description_en": "Check suit look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
+      { "image": "/images/stars/s007-wangyibo-look2.jpg", "description_cn": "针织开衫舞台造型", "description_en": "Knit cardigan stage look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
     ],
     "related_products": ["p009", "p002"]
   },
   {
     "id": "s008",
     "name_cn": "迪丽热巴", "name_en": "Dilraba Dilmurat",
-    "avatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=400",
+    "avatar": "/images/stars/s008-dilireba-avatar.jpg",
     "height": 168, "weight": 50,
     "style_tags_cn": ["辣妹", "法式"], "style_tags_en": ["Trendy", "French"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400", "description_cn": "杂志封面造型", "description_en": "Magazine cover look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
-      { "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "description_cn": "颁奖礼造型", "description_en": "Award ceremony look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      { "image": "/images/stars/s008-dilireba-look1.jpg", "description_cn": "黄色缎面礼服造型", "description_en": "Yellow satin gown look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
+      { "image": "/images/stars/s008-dilireba-look2.jpg", "description_cn": "红色珠宝裙造型", "description_en": "Red jeweled dress look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
     ],
     "related_products": ["p012", "p008"]
   }

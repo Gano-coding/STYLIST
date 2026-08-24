@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useApp } from "../context/AppContext";
-import { getColorHex } from "../utils/huangli";
+import { getColorHex, getAvoidReason } from "../utils/huangli";
 import ColorPatternIcon from "./ColorPatternIcon";
 
 export default function TodayHuangliCard({ huangli, products }) {
@@ -58,12 +58,15 @@ export default function TodayHuangliCard({ huangli, products }) {
             <div className="flex gap-4">
               {(huangli.avoid_colors || []).map((color, i) => (
                 <div key={color} className="flex flex-col items-center gap-1">
-                  <span className="relative inline-block">
+                  <span className="relative inline-block group">
                     <span className="block opacity-50 grayscale-[0.4]">
                       <ColorPatternIcon color={getColorHex(color)} index={dayNum + i + 3} size={36} />
                     </span>
                     <span className="absolute inset-0 flex items-center" aria-hidden="true">
                       <span className="w-full h-[2px] bg-almanac-red/80 rotate-45" />
+                    </span>
+                    <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max max-w-[200px] whitespace-normal bg-almanac-paper border border-almanac-red text-almanac-ink text-xs leading-relaxed px-2.5 py-1.5 shadow-[2px_2px_0_rgba(142,43,33,0.25)] opacity-0 group-hover:opacity-100 transition-opacity duration-150 z-20">
+                      {getAvoidReason(color, huangli.day_wuxing, lang)}
                     </span>
                   </span>
                   <span className="text-xs text-almanac-ink/50">{color}</span>

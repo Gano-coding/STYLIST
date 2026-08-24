@@ -6,7 +6,7 @@
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400",
     "price_cny": 599, "price_usd": 85,
     "category_cn": "上装", "category_en": "Tops",
-    "style_tags_cn": ["通勤", "极简"], "style_tags_en": ["Office", "Minimalist"],
+    "style_tags_cn": ["静奢风", "格雷系"], "style_tags_en": ["Quiet Luxury", "Grey Core"],
     "color_tags": ["黑色", "灰色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p001", "global": "https://www.amazon.com/dp/p001" }
@@ -18,7 +18,7 @@
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
     "price_cny": 129, "price_usd": 19,
     "category_cn": "上装", "category_en": "Tops",
-    "style_tags_cn": ["美式休闲", "运动"], "style_tags_en": ["American Casual", "Sporty"],
+    "style_tags_cn": ["松弛感", "复古运动"], "style_tags_en": ["Effortless", "Retro Sporty"],
     "color_tags": ["白色", "蓝色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p002", "global": "https://www.amazon.com/dp/p002" }
@@ -30,7 +30,7 @@
     "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400",
     "price_cny": 459, "price_usd": 65,
     "category_cn": "上装", "category_en": "Tops",
-    "style_tags_cn": ["极简", "复古"], "style_tags_en": ["Minimalist", "Vintage"],
+    "style_tags_cn": ["格雷系", "复古"], "style_tags_en": ["Grey Core", "Vintage"],
     "color_tags": ["米色", "白色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p003", "global": "https://www.amazon.com/dp/p003" }
@@ -42,7 +42,7 @@
     "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400",
     "price_cny": 899, "price_usd": 128,
     "category_cn": "上装", "category_en": "Tops",
-    "style_tags_cn": ["运动", "极简"], "style_tags_en": ["Sporty", "Minimalist"],
+    "style_tags_cn": ["复古运动", "格雷系"], "style_tags_en": ["Retro Sporty", "Grey Core"],
     "color_tags": ["黑色", "红色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p004", "global": "https://www.amazon.com/dp/p004" }
@@ -54,7 +54,7 @@
     "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
     "price_cny": 399, "price_usd": 57,
     "category_cn": "下装", "category_en": "Bottoms",
-    "style_tags_cn": ["美式休闲", "复古"], "style_tags_en": ["American Casual", "Vintage"],
+    "style_tags_cn": ["松弛感", "复古"], "style_tags_en": ["Effortless", "Vintage"],
     "color_tags": ["蓝色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p005", "global": "https://www.amazon.com/dp/p005" }
@@ -66,7 +66,7 @@
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
     "price_cny": 799, "price_usd": 113,
     "category_cn": "下装", "category_en": "Bottoms",
-    "style_tags_cn": ["通勤", "极简"], "style_tags_en": ["Office", "Minimalist"],
+    "style_tags_cn": ["静奢风", "格雷系"], "style_tags_en": ["Quiet Luxury", "Grey Core"],
     "color_tags": ["灰色", "黑色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p006", "global": "https://www.amazon.com/dp/p006" }
@@ -78,7 +78,7 @@
     "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d77?w=400",
     "price_cny": 559, "price_usd": 79,
     "category_cn": "下装", "category_en": "Bottoms",
-    "style_tags_cn": ["甜美", "法式"], "style_tags_en": ["Sweet", "French"],
+    "style_tags_cn": ["芭蕾甜妹", "法式"], "style_tags_en": ["Balletcore", "French"],
     "color_tags": ["粉色", "米色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p007", "global": "https://www.amazon.com/dp/p007" }
@@ -90,7 +90,7 @@
     "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400",
     "price_cny": 499, "price_usd": 71,
     "category_cn": "鞋包", "category_en": "Shoes & Bags",
-    "style_tags_cn": ["法式", "甜美"], "style_tags_en": ["French", "Sweet"],
+    "style_tags_cn": ["法式", "芭蕾甜妹"], "style_tags_en": ["French", "Balletcore"],
     "color_tags": ["黑色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p008", "global": "https://www.amazon.com/dp/p008" }
@@ -114,7 +114,7 @@
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400",
     "price_cny": 1299, "price_usd": 184,
     "category_cn": "鞋包", "category_en": "Shoes & Bags",
-    "style_tags_cn": ["通勤", "法式"], "style_tags_en": ["Office", "French"],
+    "style_tags_cn": ["静奢风", "法式"], "style_tags_en": ["Quiet Luxury", "French"],
     "color_tags": ["棕色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p010", "global": "https://www.amazon.com/dp/p010" }
@@ -126,7 +126,7 @@
     "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400",
     "price_cny": 259, "price_usd": 37,
     "category_cn": "配饰", "category_en": "Accessories",
-    "style_tags_cn": ["复古", "甜美"], "style_tags_en": ["Vintage", "Sweet"],
+    "style_tags_cn": ["复古", "芭蕾甜妹"], "style_tags_en": ["Vintage", "Balletcore"],
     "color_tags": ["红色", "金色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p011", "global": "https://www.amazon.com/dp/p011" }
@@ -138,7 +138,7 @@
     "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400",
     "price_cny": 89, "price_usd": 13,
     "category_cn": "配饰", "category_en": "Accessories",
-    "style_tags_cn": ["极简", "辣妹"], "style_tags_en": ["Minimalist", "Trendy"],
+    "style_tags_cn": ["格雷系", "辣妹"], "style_tags_en": ["Grey Core", "Trendy"],
     "color_tags": ["金色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p012", "global": "https://www.amazon.com/dp/p012" }
@@ -150,7 +150,7 @@
     "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400",
     "price_cny": 199, "price_usd": 28,
     "category_cn": "鞋包", "category_en": "Shoes & Bags",
-    "style_tags_cn": ["运动", "美式休闲"], "style_tags_en": ["Sporty", "American Casual"],
+    "style_tags_cn": ["复古运动", "松弛感"], "style_tags_en": ["Retro Sporty", "Effortless"],
     "color_tags": ["白色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p013", "global": "https://www.amazon.com/dp/p013" }
@@ -162,7 +162,7 @@
     "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400",
     "price_cny": 529, "price_usd": 75,
     "category_cn": "上装", "category_en": "Tops",
-    "style_tags_cn": ["极简", "法式"], "style_tags_en": ["Minimalist", "French"],
+    "style_tags_cn": ["格雷系", "法式"], "style_tags_en": ["Grey Core", "French"],
     "color_tags": ["米色"],
     "is_domestic": true,
     "links": { "cn": "https://item.taobao.com/item.htm?id=p014", "global": "https://www.amazon.com/dp/p014" }

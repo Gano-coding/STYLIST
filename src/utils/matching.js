@@ -60,6 +60,10 @@ function matchByHeightWeightStyle(user, list) {
         score += 15;
       }
     });
+    // 知识库体型：与条目体型标签一致时加分（博主数据含 body_type_cn）
+    if (user?.bodyTypeCn && entry.body_type_cn === user.bodyTypeCn) {
+      score += 25;
+    }
     return { ...entry, score };
   });
   return scored.sort((a, b) => b.score - a.score).slice(0, 3);

@@ -32,14 +32,16 @@ const questions = [
     titleKey: "q3",
     type: "multi",
     options: [
-      { value: "通勤", label_cn: "通勤", label_en: "Office" },
-      { value: "法式", label_cn: "法式", label_en: "French" },
-      { value: "美式休闲", label_cn: "美式休闲", label_en: "American Casual" },
-      { value: "复古", label_cn: "复古", label_en: "Vintage" },
-      { value: "极简", label_cn: "极简", label_en: "Minimalist" },
-      { value: "甜美", label_cn: "甜美", label_en: "Sweet" },
+      { value: "格雷系", label_cn: "格雷系", label_en: "Grey Core" },
+      { value: "静奢风", label_cn: "静奢风", label_en: "Quiet Luxury" },
+      { value: "松弛感", label_cn: "松弛感", label_en: "Effortless" },
+      { value: "新中式", label_cn: "新中式", label_en: "New Chinese" },
+      { value: "知识分子风", label_cn: "知识分子风", label_en: "Poetcore" },
+      { value: "芭蕾甜妹", label_cn: "芭蕾甜妹", label_en: "Balletcore" },
       { value: "辣妹", label_cn: "辣妹", label_en: "Trendy" },
-      { value: "运动", label_cn: "运动", label_en: "Sporty" }
+      { value: "复古", label_cn: "复古", label_en: "Vintage" },
+      { value: "复古运动", label_cn: "复古运动", label_en: "Retro Sporty" },
+      { value: "法式", label_cn: "法式", label_en: "French" }
     ]
   },
   {
@@ -64,6 +66,29 @@ const questions = [
       { value: "马丁靴", label_cn: "马丁靴", label_en: "Combat Boots" },
       { value: "玛丽珍鞋", label_cn: "玛丽珍鞋", label_en: "Mary Janes" },
       { value: "乐福鞋", label_cn: "乐福鞋", label_en: "Loafers" }
+    ]
+  },
+  {
+    id: "bodyType",
+    titleKey: "q6",
+    type: "single",
+    options: [
+      { value: "pear", label_cn: "梨形 · 肩窄腰细、臀腿丰满", label_en: "Pear · narrow shoulders, fuller hips" },
+      { value: "apple", label_cn: "苹果型 · 四肢纤细、腰腹丰满", label_en: "Apple · slim limbs, fuller midsection" },
+      { value: "hourglass", label_cn: "沙漏型 · 肩臀同宽、腰线明显", label_en: "Hourglass · balanced shoulders & hips, defined waist" },
+      { value: "rectangle", label_cn: "H型 · 肩腰臀宽度接近", label_en: "Rectangle · shoulders, waist & hips aligned" },
+      { value: "inverted_triangle", label_cn: "倒三角 · 肩宽臀窄", label_en: "Inverted Triangle · broad shoulders, narrow hips" }
+    ]
+  },
+  {
+    id: "colorSeason",
+    titleKey: "q7",
+    type: "single",
+    options: [
+      { value: "spring", label_cn: "春季型 · 暖皮浅发、五官明亮", label_en: "Spring · warm tone, light hair, bright features" },
+      { value: "summer", label_cn: "夏季型 · 冷皮灰发、气质柔和", label_en: "Summer · cool tone, ash hair, soft features" },
+      { value: "autumn", label_cn: "秋季型 · 暖皮深发、眼睛深棕", label_en: "Autumn · warm tone, dark hair, deep brown eyes" },
+      { value: "winter", label_cn: "冬季型 · 冷皮深发、对比强烈", label_en: "Winter · cool tone, dark hair, high contrast" }
     ]
   }
 ];

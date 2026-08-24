@@ -151,3 +151,40 @@ export const quickReplies = {
   zh: ["今天穿什么", "约会穿搭", "黑色配什么颜色"],
   en: ["What to wear today", "Date outfit ideas", "What goes with black"]
 };
+
+/** 收到穿搭照片后的反问（索要风格标签） */
+export const photoAskReplies = {
+  zh: "哇，这套收到啦，已存进你的穿搭库～这套是什么风格呀？（比如「新中式」「复古」，回「算了」就先不标）",
+  en: "Love it — saved to your lookbook! What style is this look? (e.g. \"New Chinese\", \"Vintage\" — or say \"skip\")"
+};
+
+/** 贴上标签后的确认 */
+export function photoTaggedReply(tags, lang = "zh") {
+  const label = tags.join(lang === "zh" ? "、" : ", ");
+  return lang === "zh"
+    ? `已贴上「${label}」标签，随时来穿搭库找它～`
+    : `Tagged "${label}" — find it in your lookbook anytime!`;
+}
+
+/** 用户放弃打标时的确认 */
+export const photoNoTagReplies = {
+  zh: "好嘞，先原样存进穿搭库啦～",
+  en: "No problem, saved as is!"
+};
+
+const SKIP_TAG_WORDS = ["算了", "不用", "跳过", "不标", "skip", "no", "nah", "pass"];
+
+/** 判断用户回复是否表示跳过打标签 */
+export function isSkipTag(text) {
+  const normalized = (text || "").trim().toLowerCase();
+  return SKIP_TAG_WORDS.some((w) => normalized === w.toLowerCase());
+}
+
+/** 把用户回复拆成标签列表（支持逗号/顿号/空格分隔，最多 3 个） */
+export function parseTagReply(text) {
+  return (text || "")
+    .split(/[,，、\/\s]+/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .slice(0, 3);
+}

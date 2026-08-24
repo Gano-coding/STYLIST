@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { useApp } from "../context/AppContext";
 import { usePandaDrop, useLetterStagger } from "../hooks/usePandaDrop";
 import TodayHuangliCard from "../components/TodayHuangliCard";
-import SimilarTaSection from "../components/SimilarTaSection";
 import StylistPanda from "../components/StylistPanda";
 import { getTodayHuangli } from "../utils/huangli";
 import { fallbackHuangli } from "../data/fallback";
@@ -103,8 +102,6 @@ export default function Home() {
       </div>
 
       <StylistPanda />
-
-      <SimilarTaSection />
 
       {/* print colophon — zine imprint */}
       <div className="container-max px-4 pb-10">

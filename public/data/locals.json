@@ -4,7 +4,7 @@
     "name_cn": "阿茶", "name_en": "Acha",
     "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
     "height": 158, "weight": 52,
-    "style_tags_cn": ["复古", "文艺"], "style_tags_en": ["Retro", "Artsy"],
+    "style_tags_cn": ["复古", "知识分子风"], "style_tags_en": ["Vintage", "Poetcore"],
     "looks": [
       { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "周末旧书店穿搭", "description_en": "Weekend bookstore look", "style_tags_cn": ["复古"], "style_tags_en": ["Retro"] }
     ],
@@ -15,9 +15,9 @@
     "name_cn": "李同", "name_en": "Li Tong",
     "avatar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
     "height": 175, "weight": 68,
-    "style_tags_cn": ["街头", "休闲"], "style_tags_en": ["Street", "Casual"],
+    "style_tags_cn": ["松弛感", "复古"], "style_tags_en": ["Effortless", "Vintage"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "description_cn": "滑板日穿搭", "description_en": "Skate day outfit", "style_tags_cn": ["街头"], "style_tags_en": ["Street"] }
+      { "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "description_cn": "滑板日穿搭", "description_en": "Skate day outfit", "style_tags_cn": ["松弛感"], "style_tags_en": ["Effortless"] }
     ],
     "related_products": []
   },
@@ -26,9 +26,9 @@
     "name_cn": "小满", "name_en": "Xiaoman",
     "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
     "height": 163, "weight": 50,
-    "style_tags_cn": ["甜美", "日常"], "style_tags_en": ["Sweet", "Daily"],
+    "style_tags_cn": ["芭蕾甜妹", "松弛感"], "style_tags_en": ["Balletcore", "Effortless"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400", "description_cn": "咖啡馆下午茶穿搭", "description_en": "Cafe afternoon look", "style_tags_cn": ["甜美"], "style_tags_en": ["Sweet"] }
+      { "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400", "description_cn": "咖啡馆下午茶穿搭", "description_en": "Cafe afternoon look", "style_tags_cn": ["芭蕾甜妹"], "style_tags_en": ["Balletcore"] }
     ],
     "related_products": []
   },
@@ -37,9 +37,9 @@
     "name_cn": "老周", "name_en": "Lao Zhou",
     "avatar": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400",
     "height": 170, "weight": 65,
-    "style_tags_cn": ["通勤", "极简"], "style_tags_en": ["Office", "Minimalist"],
+    "style_tags_cn": ["静奢风", "格雷系"], "style_tags_en": ["Quiet Luxury", "Grey Core"],
     "looks": [
-      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "地铁通勤穿搭", "description_en": "Metro commute look", "style_tags_cn": ["通勤"], "style_tags_en": ["Office"] }
+      { "image": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400", "description_cn": "地铁通勤穿搭", "description_en": "Metro commute look", "style_tags_cn": ["静奢风"], "style_tags_en": ["Quiet Luxury"] }
     ],
     "related_products": []
   }
