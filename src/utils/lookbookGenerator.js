@@ -16,7 +16,9 @@ function snapshotProduct(product) {
     title_en: product.title_en,
     image: product.image,
     price_cny: product.price_cny,
-    price_usd: product.price_usd
+    price_usd: product.price_usd,
+    member_price_cny: product.member_price_cny,
+    member_price_usd: product.member_price_usd
   };
 }
 
@@ -29,7 +31,7 @@ function dateLabels(isoDate) {
 }
 
 /** Quiz 结果 → 画报 */
-export function buildQuizLookbook({ character, bloggers = [], products = [], huangli = null, styles = [] }) {
+export function buildQuizLookbook({ character, bloggers = [], products = [], huangli = null, styles = [], outfit = [] }) {
   const date = dateLabels();
   const sections = [];
 
@@ -40,6 +42,22 @@ export function buildQuizLookbook({ character, bloggers = [], products = [], hua
       note_cn: character.description_cn,
       note_en: character.description_en,
       images: [{ src: character.image, caption_cn: character.name_cn, caption_en: character.name_en }]
+    });
+  }
+
+  // 以角色为原型的全套穿搭（上装/下装/鞋包/配饰）
+  const outfitItems = (outfit || []).filter((slot) => slot?.product);
+  if (outfitItems.length > 0) {
+    sections.push({
+      heading_cn: "原型同款全套",
+      heading_en: "The Full Look",
+      note_cn: character ? `以「${character.name_cn}」为原型搭配` : undefined,
+      note_en: character ? `A full set inspired by ${character.name_en}` : undefined,
+      images: outfitItems.map((slot) => ({
+        src: slot.product.image,
+        caption_cn: `${slot.slot_cn} · ${slot.product.title_cn}`,
+        caption_en: `${slot.slot_en} · ${slot.product.title_en}`
+      }))
     });
   }
 
@@ -75,7 +93,10 @@ export function buildQuizLookbook({ character, bloggers = [], products = [], hua
     avoidPalette: [],
     patternSeed: null,
     sections,
-    products: (products || []).slice(0, 4).map(snapshotProduct),
+    products: (outfitItems.length > 0
+      ? outfitItems.map((slot) => slot.product)
+      : (products || []).slice(0, 4)
+    ).map(snapshotProduct),
     tags: Array.isArray(styles) ? styles.slice(0, 4) : []
   };
 }

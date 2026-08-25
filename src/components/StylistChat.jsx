@@ -12,7 +12,7 @@ import {
 import { compressImage } from "../utils/image";
 import { saveLookbookItem, updateLookbookItem } from "../utils/lookbookGenerator";
 import SimilarTaSection from "./SimilarTaSection";
-import pandaAvatar from "../assets/panda-avatar.png";
+import pandaAvatar from "../assets/panda-avatar.webp";
 
 function getSpeechRecognitionCtor() {
   if (typeof window === "undefined") return null;

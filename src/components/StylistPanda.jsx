@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useApp } from "../context/AppContext";
 import StylistChat from "./StylistChat";
-import pandaStylist from "../assets/panda-avatar.png";
+import pandaStylist from "../assets/panda-avatar.webp";
 
 export default function StylistPanda() {
   const { t } = useApp();

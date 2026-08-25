@@ -57,6 +57,20 @@ export function filterProducts(products, { category, styleTag } = {}) {
   });
 }
 
+/**
+ * 按人群（性别/年龄段）过滤商品：未打标的商品视为通用款，全部放行。
+ */
+export function filterProductsByDemo(products, { gender, ageGroup } = {}) {
+  if (!Array.isArray(products)) return [];
+  return products.filter((product) => {
+    if (gender && product.gender && product.gender !== gender) return false;
+    if (ageGroup && Array.isArray(product.age_groups) && product.age_groups.length > 0) {
+      if (!product.age_groups.includes(ageGroup)) return false;
+    }
+    return true;
+  });
+}
+
 export function getPrice(product, region) {
   if (region === "cn") {
     return { symbol: "¥", amount: product.price_cny };
@@ -64,7 +78,55 @@ export function getPrice(product, region) {
   return { symbol: "$", amount: product.price_usd };
 }
 
+/** 会员订阅价；无会员价字段时回退原价 */
+export function getMemberPrice(product, region) {
+  if (region === "cn") {
+    return { symbol: "¥", amount: product.member_price_cny ?? product.price_cny };
+  }
+  return { symbol: "$", amount: product.member_price_usd ?? product.price_usd };
+}
+
+/** 一组商品的原价/会员价合计（region 感知） */
+export function sumPricePlan(products, region) {
+  const list = (products || []).filter(Boolean);
+  const symbol = region === "cn" ? "¥" : "$";
+  const original = list.reduce((sum, p) => sum + (region === "cn" ? p.price_cny : p.price_usd || 0), 0);
+  const member = list.reduce(
+    (sum, p) => sum + (region === "cn" ? p.member_price_cny ?? p.price_cny : (p.member_price_usd ?? p.price_usd) || 0),
+    0
+  );
+  return { symbol, original, member, saved: original - member };
+}
+
 export function getBuyLink(product, region) {
   if (!product?.links) return "#";
   return region === "cn" ? product.links.cn : product.links.global;
+}
+
+const OUTFIT_SLOTS = [
+  { key: "top", slot_cn: "上装", slot_en: "Top", category_cn: "上装" },
+  { key: "bottom", slot_cn: "下装", slot_en: "Bottom", category_cn: "下装" },
+  { key: "shoes", slot_cn: "鞋包", slot_en: "Shoes & Bag", category_cn: "鞋包" },
+  { key: "accessory", slot_cn: "配饰", slot_en: "Accessory", category_cn: "配饰" }
+];
+
+/**
+ * 以角色为原型拼一整套穿搭：上装 / 下装 / 鞋包 / 配饰 各选一件。
+ * 优先级：角色 related_products → 推荐商品（已按风格/知识库打分）→ 全量商品兜底。
+ */
+export function buildOutfitSet(character, recommendedProducts = [], products = []) {
+  const related = (character?.related_products || [])
+    .map((id) => products.find((p) => p.id === id))
+    .filter(Boolean);
+  const pool = [...related, ...(recommendedProducts || []), ...(products || [])];
+  const used = new Set();
+  const set = [];
+  for (const slot of OUTFIT_SLOTS) {
+    const found = pool.find((p) => !used.has(p.id) && p.category_cn === slot.category_cn);
+    if (found) {
+      used.add(found.id);
+      set.push({ ...slot, product: found });
+    }
+  }
+  return set;
 }

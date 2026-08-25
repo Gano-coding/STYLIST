@@ -1,29 +1,49 @@
+import { fixAssetPaths } from "../utils/asset";
+
 export const fallbackBloggers = [
   {
     id: "b001",
     nickname_cn: "小柚穿搭日记", nickname_en: "YouziStyle",
-    avatar: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400",
+    avatar: "/images/bloggers/b001-avatar.jpg",
     intro_cn: "162cm通勤穿搭博主，专注职场简约风格分享。",
     intro_en: "162cm office wear blogger focused on minimalist workplace style.",
     height: 162, weight: 48,
     body_type_cn: "梨形", body_type_en: "Pear",
     style_tags_cn: ["静奢风", "格雷系"], style_tags_en: ["Quiet Luxury", "Grey Core"],
     notes: [
-      { title_cn: "周一开会穿搭", title_en: "Monday Meeting Look", image: "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", likes: 1280, url: "https://example.com/note/1" }
+      {
+        title_cn: "印花裙出街look", title_en: "Printed Dress Street Look",
+        image: "/images/bloggers/b001-note1.jpg", likes: 1280, url: "https://example.com/note/1",
+        items: [
+          { part: "top", image: "/images/bloggers/b001-note1-top.jpg", product_id: "p014" },
+          { part: "bottom", image: "/images/bloggers/b001-note1-bottom.jpg", product_id: "p007" },
+          { part: "feet", image: "/images/bloggers/b001-note1-feet.jpg", product_id: "p009" }
+        ]
+      },
+      { title_cn: "香芋紫针织衫", title_en: "Lavender Knit at Cafe", image: "/images/bloggers/b001-note2.jpg", likes: 980, url: "https://example.com/note/2" }
     ],
     related_products: ["p001", "p006"]
   },
   {
     id: "b002",
     nickname_cn: "阿May的法式生活", nickname_en: "MayFrenchLife",
-    avatar: "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400",
+    avatar: "/images/bloggers/b002-avatar.jpg",
     intro_cn: "165cm法式风格爱好者，擅长用配饰点亮日常穿搭。",
     intro_en: "165cm French style enthusiast, skilled at using accessories to elevate everyday looks.",
     height: 165, weight: 50,
     body_type_cn: "沙漏形", body_type_en: "Hourglass",
     style_tags_cn: ["法式", "芭蕾甜妹"], style_tags_en: ["French", "Balletcore"],
     notes: [
-      { title_cn: "丝巾的十种绑法", title_en: "10 Ways to Tie a Scarf", image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400", likes: 2100, url: "https://example.com/note/3" }
+      {
+        title_cn: "奶茶裙配粉开衫", title_en: "Beige Dress with Pink Cardigan",
+        image: "/images/bloggers/b002-note1.jpg", likes: 2100, url: "https://example.com/note/3",
+        items: [
+          { part: "top", image: "/images/bloggers/b002-note1-top.jpg", product_id: "p014" },
+          { part: "bottom", image: "/images/bloggers/b002-note1-bottom.jpg", product_id: "p007" },
+          { part: "feet", image: "/images/bloggers/b002-note1-feet.jpg", product_id: "p008" }
+        ]
+      },
+      { title_cn: "焦糖吊带裙", title_en: "Caramel Slip Dress", image: "/images/bloggers/b002-note2.jpg", likes: 1560, url: "https://example.com/note/4" }
     ],
     related_products: ["p007", "p011"]
   }
@@ -32,29 +52,123 @@ export const fallbackBloggers = [
 export const fallbackCharacters = [
   {
     id: "c001",
-    name_cn: "林悦", name_en: "Lin Yue",
+    name_cn: "唐晶", name_en: "Tang Jing",
     show_cn: "《我的前半生》", show_en: "The First Half of My Life",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
+    image: "/images/characters/c001-tangjing.jpg",
+    gender: "女装",
+    age_range: [26, 40],
     style_tags_cn: ["静奢风", "格雷系"], style_tags_en: ["Quiet Luxury", "Grey Core"],
+    description_cn: "干练利落的职场精英，西装与衬衫信手拈来，气场全开",
+    description_en: "A sharp and capable career elite who owns every blazer and shirt she wears",
     height_range: [160, 168],
-    scenes_cn: ["职场", "商务会议"], scenes_en: ["Workplace", "Business Meeting"],
-    description_cn: "干练利落的职场女性，偏好简约剪裁与中性色调，展现独立自信的一面。",
-    description_en: "A sharp, capable career woman who favors clean cuts and neutral tones, radiating independence and confidence.",
-    related_products: ["p001", "p006", "p010"],
-    shoe_match: ["高跟鞋", "乐福鞋"]
+    scenes_cn: ["职场", "商务会议"], scenes_en: ["Workplace", "Business meetings"],
+    shoe_match_cn: ["高跟鞋", "乐福鞋"], shoe_match_en: ["Heels", "Loafers"],
+    related_products: ["p001", "p006", "p010"]
   },
   {
     id: "c002",
-    name_cn: "夏语冰", name_en: "Xia Yubing",
+    name_cn: "陈小希", name_en: "Chen Xiaoxi",
     show_cn: "《致我们单纯的小美好》", show_en: "A Love So Beautiful",
-    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
-    style_tags_cn: ["芭蕾甜妹", "法式"], style_tags_en: ["Balletcore", "French"],
+    image: "/images/characters/c002-chenxiaoxi.jpg",
+    gender: "女装",
+    age_range: [13, 22],
+    style_tags_cn: ["芭蕾甜妹", "松弛感"], style_tags_en: ["Balletcore", "Effortless"],
+    description_cn: "青春甜美的邻家女孩，清新自然，笑容治愈一切",
+    description_en: "A sweet girl-next-door whose fresh, natural style heals everything",
     height_range: [155, 163],
-    scenes_cn: ["校园", "约会"], scenes_en: ["Campus", "Date"],
-    description_cn: "青春甜美的邻家女孩，喜欢碎花裙与蝴蝶结元素，散发少女气息。",
-    description_en: "A sweet girl-next-door type who loves floral dresses and bow details, giving off youthful charm.",
-    related_products: ["p007", "p008", "p011"],
-    shoe_match: ["玛丽珍鞋", "高跟鞋"]
+    scenes_cn: ["校园", "约会"], scenes_en: ["Campus", "Dates"],
+    shoe_match_cn: ["玛丽珍鞋", "运动鞋"], shoe_match_en: ["Mary Janes", "Sneakers"],
+    related_products: ["p002", "p007", "p013"]
+  },
+  {
+    id: "c003",
+    name_cn: "顾曼桢", name_en: "Gu Manzhen",
+    show_cn: "《半生缘》", show_en: "Half a Lifelong Romance",
+    image: "/images/characters/c003-gumanzhen.jpg",
+    gender: "女装",
+    age_range: [20, 35],
+    style_tags_cn: ["新中式", "复古"], style_tags_en: ["New Chinese", "Vintage"],
+    description_cn: "温婉知性的民国女子，旗袍加身自有一段风流态度",
+    description_en: "A gentle, intellectual woman of the Republic era, effortlessly elegant in qipao",
+    height_range: [160, 168],
+    scenes_cn: ["约会", "文化活动"], scenes_en: ["Dates", "Cultural events"],
+    shoe_match_cn: ["低跟鞋", "绣花鞋"], shoe_match_en: ["Low heels", "Embroidered shoes"],
+    related_products: ["p010", "p006"]
+  },
+  {
+    id: "c004",
+    name_cn: "戚百草", name_en: "Qi Baicao",
+    show_cn: "《旋风少女》", show_en: "The Whirlwind Girl",
+    image: "/images/characters/c004-qibaicao.jpg",
+    gender: "女装",
+    age_range: [13, 24],
+    style_tags_cn: ["复古运动", "松弛感"], style_tags_en: ["Retro Sporty", "Effortless"],
+    description_cn: "坚韧元气的跆拳道少女，简约舒适的穿搭透着满满活力",
+    description_en: "A resilient, energetic taekwondo girl whose simple comfy outfits radiate vitality",
+    height_range: [155, 165],
+    scenes_cn: ["运动", "户外"], scenes_en: ["Sports", "Outdoor"],
+    shoe_match_cn: ["运动鞋", "帆布鞋"], shoe_match_en: ["Sneakers", "Canvas shoes"],
+    related_products: ["p013", "p004", "p002"]
+  },
+  {
+    id: "c005",
+    name_cn: "魏璎珞", name_en: "Wei Yingluo",
+    show_cn: "《延禧攻略》", show_en: "Story of Yanxi Palace",
+    image: "/images/characters/c005-weiyingluo.jpg",
+    gender: "女装",
+    age_range: [16, 35],
+    style_tags_cn: ["新中式", "知识分子风"], style_tags_en: ["New Chinese", "Poetcore"],
+    description_cn: "沉稳聪慧的古典美人，素雅刺绣衬出骨子里的坚韧",
+    description_en: "A composed and clever classical beauty whose quiet embroidery reveals inner strength",
+    height_range: [158, 166],
+    scenes_cn: ["古风摄影", "文化展览"], scenes_en: ["Traditional photoshoots", "Cultural exhibitions"],
+    shoe_match_cn: ["绣花鞋", "低跟鞋"], shoe_match_en: ["Embroidered shoes", "Low heels"],
+    related_products: ["p010", "p014"]
+  },
+  {
+    id: "c006",
+    name_cn: "顾佳", name_en: "Gu Jia",
+    show_cn: "《三十而已》", show_en: "Nothing But Thirty",
+    image: "/images/characters/c006-gujia.jpg",
+    gender: "女装",
+    age_range: [28, 42],
+    style_tags_cn: ["静奢风", "法式"], style_tags_en: ["Quiet Luxury", "French"],
+    description_cn: "精致从容的都市精英，优雅得体，品味无可挑剔",
+    description_en: "A poised urban elite with impeccable taste and effortless elegance",
+    height_range: [160, 170],
+    scenes_cn: ["职场", "社交"], scenes_en: ["Workplace", "Social events"],
+    shoe_match_cn: ["高跟鞋", "短靴"], shoe_match_en: ["Heels", "Ankle boots"],
+    related_products: ["p001", "p011", "p005"]
+  },
+  {
+    id: "c007",
+    name_cn: "曲筱绡", name_en: "Qu Xiaoxiao",
+    show_cn: "《欢乐颂》", show_en: "Ode to Joy",
+    image: "/images/characters/c007-quxiaoxiao.jpg",
+    gender: "女装",
+    age_range: [22, 35],
+    style_tags_cn: ["辣妹", "复古"], style_tags_en: ["Trendy", "Vintage"],
+    description_cn: "古灵精怪的富家女孩，混搭大胆前卫，从不按常理出牌",
+    description_en: "A quirky rich girl who mixes bold pieces and never plays by the rules",
+    height_range: [152, 162],
+    scenes_cn: ["都市社交", "夜生活"], scenes_en: ["City social", "Nightlife"],
+    shoe_match_cn: ["高跟鞋", "短靴"], shoe_match_en: ["Heels", "Ankle boots"],
+    related_products: ["p012", "p008"]
+  },
+  {
+    id: "c008",
+    name_cn: "余周周", name_en: "Yu Zhouzhou",
+    show_cn: "《你好，旧时光》", show_en: "My Huckleberry Friends",
+    image: "/images/characters/c008-yuzhouzhou.jpg",
+    gender: "女装",
+    age_range: [13, 24],
+    style_tags_cn: ["松弛感", "格雷系"], style_tags_en: ["Effortless", "Grey Core"],
+    description_cn: "随性舒适的文艺少女，宽松自然，像旧时光一样温柔",
+    description_en: "A laid-back literary girl whose loose, natural style is as gentle as old times",
+    height_range: [155, 165],
+    scenes_cn: ["校园", "日常"], scenes_en: ["Campus", "Daily life"],
+    shoe_match_cn: ["帆布鞋", "运动鞋"], shoe_match_en: ["Canvas shoes", "Sneakers"],
+    related_products: ["p003", "p007", "p004"]
   }
 ];
 
@@ -66,7 +180,14 @@ export const fallbackStars = [
     height: 165, weight: 48,
     style_tags_cn: ["静奢风", "法式"], style_tags_en: ["Quiet Luxury", "French"],
     looks: [
-      { image: "/images/stars/s001-zhouyutong-look1.jpg", description_cn: "活动金色礼服造型", description_en: "Gold gown event look", style_tags_cn: ["法式"], style_tags_en: ["French"] }
+      {
+        image: "/images/stars/s001-zhouyutong-look1.jpg", description_cn: "活动金色礼服造型", description_en: "Gold gown event look", style_tags_cn: ["法式"], style_tags_en: ["French"],
+        items: [
+          { part: "top", image: "/images/stars/s001-zhouyutong-look1-top.jpg", product_id: "p014" },
+          { part: "bottom", image: "/images/stars/s001-zhouyutong-look1-bottom.jpg", product_id: "p007" },
+          { part: "feet", image: "/images/stars/s001-zhouyutong-look1-feet.jpg", product_id: "p008" }
+        ]
+      }
     ],
     related_products: ["p001", "p010"]
   },
@@ -77,7 +198,14 @@ export const fallbackStars = [
     height: 160, weight: 45,
     style_tags_cn: ["芭蕾甜妹", "辣妹"], style_tags_en: ["Balletcore", "Trendy"],
     looks: [
-      { image: "/images/stars/s002-zhaolusi-look2.jpg", description_cn: "户外蝴蝶结造型", description_en: "Outdoor bow look", style_tags_cn: ["芭蕾甜妹"], style_tags_en: ["Balletcore"] }
+      {
+        image: "/images/stars/s002-zhaolusi-look2.jpg", description_cn: "户外蝴蝶结造型", description_en: "Outdoor bow look", style_tags_cn: ["芭蕾甜妹"], style_tags_en: ["Balletcore"],
+        items: [
+          { part: "top", image: "/images/stars/s002-zhaolusi-look2-top.jpg", product_id: "p002" },
+          { part: "bottom", image: "/images/stars/s002-zhaolusi-look2-bottom.jpg", product_id: "p007" },
+          { part: "feet", image: "/images/stars/s002-zhaolusi-look2-feet.jpg", product_id: "p013" }
+        ]
+      }
     ],
     related_products: ["p008", "p012"]
   }
@@ -136,7 +264,10 @@ export const fallbackProducts = [
     title_cn: "羊毛混纺西装外套", title_en: "Wool Blend Blazer",
     image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400",
     price_cny: 599, price_usd: 85,
+    member_price_cny: 479, member_price_usd: 68,
     category_cn: "上装", category_en: "Tops",
+    gender: "女装",
+    age_groups: ["18-25", "26-35", "36-45"],
     style_tags_cn: ["静奢风", "格雷系"], style_tags_en: ["Quiet Luxury", "Grey Core"],
     color_tags: ["黑色", "灰色"],
     is_domestic: true,
@@ -148,6 +279,7 @@ export const fallbackProducts = [
     title_cn: "纯棉圆领T恤", title_en: "Cotton Crew Neck Tee",
     image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
     price_cny: 129, price_usd: 19,
+    member_price_cny: 103, member_price_usd: 15,
     category_cn: "上装", category_en: "Tops",
     style_tags_cn: ["松弛感", "复古运动"], style_tags_en: ["Effortless", "Retro Sporty"],
     color_tags: ["白色", "蓝色"],
@@ -160,7 +292,10 @@ export const fallbackProducts = [
     title_cn: "尖头细跟高跟鞋", title_en: "Pointed Toe Stiletto Heels",
     image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400",
     price_cny: 499, price_usd: 71,
+    member_price_cny: 399, member_price_usd: 57,
     category_cn: "鞋包", category_en: "Shoes & Bags",
+    gender: "女装",
+    age_groups: ["18-25", "26-35", "36-45"],
     style_tags_cn: ["法式", "芭蕾甜妹"], style_tags_en: ["French", "Balletcore"],
     color_tags: ["黑色"],
     is_domestic: true,
@@ -334,3 +469,15 @@ export const fallbackKnowledge = {
     }
   }
 };
+
+// 为所有 fallback 数据中的 "/images/..." 路径拼接部署 base 前缀
+[
+  fallbackBloggers,
+  fallbackCharacters,
+  fallbackStars,
+  fallbackLocals,
+  fallbackMagazines,
+  fallbackProducts,
+  fallbackHuangli,
+  fallbackKnowledge
+].forEach(fixAssetPaths);

@@ -17,6 +17,8 @@ function getInitialRegion(lang) {
 }
 
 const initialQuizAnswers = {
+  gender: "",
+  age: "",
   height: "",
   weight: "",
   styles: [],

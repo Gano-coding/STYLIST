@@ -4,6 +4,29 @@ import { useApp } from "../context/AppContext";
 
 const questions = [
   {
+    id: "gender",
+    titleKey: "q_gender",
+    type: "single",
+    options: [
+      { value: "女装", label_cn: "女装", label_en: "Womenswear" },
+      { value: "男装", label_cn: "男装", label_en: "Menswear" },
+      { value: "童装", label_cn: "童装", label_en: "Kidswear" }
+    ]
+  },
+  {
+    id: "age",
+    titleKey: "q_age",
+    type: "single",
+    options: [
+      { value: "3-12", label_cn: "3-12岁", label_en: "3-12 yrs" },
+      { value: "13-17", label_cn: "13-17岁", label_en: "13-17 yrs" },
+      { value: "18-25", label_cn: "18-25岁", label_en: "18-25 yrs" },
+      { value: "26-35", label_cn: "26-35岁", label_en: "26-35 yrs" },
+      { value: "36-45", label_cn: "36-45岁", label_en: "36-45 yrs" },
+      { value: "46+", label_cn: "46岁以上", label_en: "46+ yrs" }
+    ]
+  },
+  {
     id: "height",
     titleKey: "q1",
     type: "single",

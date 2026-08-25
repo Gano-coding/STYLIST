@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# 素材探针与路演文件（不进公开仓库）
+assets-src/
+pitch/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

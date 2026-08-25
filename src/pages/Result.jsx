@@ -7,8 +7,11 @@ import PaperweightIcon from "../components/PaperweightIcon";
 import Tag from "../components/Tag";
 import EmptyState from "../components/EmptyState";
 import { matchCharacters, matchBloggers, matchStars } from "../utils/matching";
-import { recommendProducts } from "../utils/productFilter";
-import { getTodayHuangli, getColorHex } from "../utils/huangli";
+import { recommendProducts, filterProductsByDemo, buildOutfitSet } from "../utils/productFilter";
+import { getTodayHuangli } from "../utils/huangli";
+import AlmanacCard from "../components/AlmanacCard";
+import OutfitGuide from "../components/OutfitGuide";
+import LookItems from "../components/LookItems";
 import {
   pick,
   getBodyTypeAdvice,
@@ -29,6 +32,7 @@ import {
   fallbackHuangli,
   fallbackKnowledge
 } from "../data/fallback";
+import { withBase, fixAssetPaths } from "../utils/asset";
 
 function parseRangeMidpoint(rangeStr) {
   if (!rangeStr) return 0;
@@ -107,31 +111,31 @@ export default function Result() {
     let anyFailed = false;
 
     Promise.all([
-      fetch("/data/characters.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/characters.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackCharacters;
       }),
-      fetch("/data/bloggers.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/bloggers.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackBloggers;
       }),
-      fetch("/data/stars.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/stars.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackStars;
       }),
-      fetch("/data/magazines.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/magazines.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackMagazines;
       }),
-      fetch("/data/products.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/products.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackProducts;
       }),
-      fetch("/data/huangli.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/huangli.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackHuangli;
       }),
-      fetch("/data/knowledge.json").then((res) => (res.ok ? res.json() : Promise.reject())).catch(() => {
+      fetch(withBase("/data/knowledge.json")).then((res) => (res.ok ? res.json() : Promise.reject())).then(fixAssetPaths).catch(() => {
         anyFailed = true;
         return fallbackKnowledge;
       })
@@ -156,6 +160,8 @@ export default function Result() {
   const user = {
     height: parseRangeMidpoint(quizAnswers.height),
     weight: parseRangeMidpoint(quizAnswers.weight),
+    gender: quizAnswers.gender,
+    age: parseRangeMidpoint(quizAnswers.age),
     styles: quizAnswers.styles || [],
     scene: quizAnswers.scene,
     shoe: quizAnswers.shoe,
@@ -172,11 +178,25 @@ export default function Result() {
   const topCharacters = matchCharacters(user, characters);
   const topBloggers = matchBloggers(user, bloggers);
   const topStars = matchStars(user, stars);
-  const recommendedProducts = recommendProducts(user.styles, products, 8, kbCtx);
+  // 按性别/年龄段过滤商品；未打标的通用款始终可见，不足 8 个时用全量补齐
+  const demoProducts = filterProductsByDemo(products, { gender: user.gender, ageGroup: quizAnswers.age });
+  const recommendedProducts = recommendProducts(user.styles, demoProducts, 8, kbCtx);
+  if (recommendedProducts.length < 8) {
+    const pickedIds = new Set(recommendedProducts.map((p) => p.id));
+    const restPool = products.filter((p) => !pickedIds.has(p.id));
+    recommendedProducts.push(...recommendProducts(user.styles, restPool, 8 - recommendedProducts.length, kbCtx));
+  }
+  // 人群命中的商品优先，其余作为兜底池（用于套装补齐空位）
+  const demoIds = new Set(demoProducts.map((p) => p.id));
+  const demoFirstPool = [...demoProducts, ...products.filter((p) => !demoIds.has(p.id))];
   const todayHuangli = getTodayHuangli(huangliList);
-  const huangliProducts = todayHuangli
-    ? products.filter((p) => (todayHuangli.recommended_products || []).includes(p.id)).slice(0, 2)
-    : [];
+
+  // 以最相似角色为原型的全套穿搭（上装/下装/鞋包/配饰）
+  const outfitSet = buildOutfitSet(topCharacters[0], recommendedProducts, demoFirstPool);
+  const outfitFormula =
+    (styleAdvices.length > 0 && pick(styleAdvices[0], "formula", lang)) ||
+    (sceneAdvice && pick(sceneAdvice, "formula", lang)) ||
+    "";
 
   const findProducts = (ids) =>
     (ids || []).map((id) => products.find((p) => p.id === id)).filter(Boolean);
@@ -208,39 +228,13 @@ export default function Result() {
         </section>
       )}
 
+      {topCharacters.length > 0 && (
+        <OutfitGuide character={topCharacters[0]} outfitSet={outfitSet} formula={outfitFormula} />
+      )}
+
       {todayHuangli && (
-        <section className="bg-accent/10 rounded-xl p-6">
-          <h3 className="font-display font-semibold text-lg text-text-primary mb-2">
-            {t("today_huangli")}
-          </h3>
-          <p className="text-sm text-text-secondary mb-3">
-            {(lang === "zh" ? todayHuangli.day_wuxing : todayHuangli.day_wuxing_en) +
-              " · " +
-              t("lucky_colors") +
-              ": " +
-              (todayHuangli.lucky_colors || []).join("、")}
-          </p>
-          <div className="flex gap-3 mb-3">
-            {(todayHuangli.lucky_colors || []).map((color) => (
-              <span
-                key={color}
-                className="w-6 h-6 rounded-full border border-border-soft"
-                style={{ backgroundColor: getColorHex(color) }}
-              />
-            ))}
-          </div>
-          {huangliProducts.length > 0 && (
-            <div className="flex gap-3">
-              {huangliProducts.map((product) => (
-                <img
-                  key={product.id}
-                  src={product.image}
-                  alt=""
-                  className="w-14 h-14 rounded-lg object-cover border border-border-soft"
-                />
-              ))}
-            </div>
-          )}
+        <section>
+          <AlmanacCard today={todayHuangli} />
         </section>
       )}
 
@@ -362,7 +356,16 @@ export default function Result() {
             {topBloggers.map((blogger, i) => {
               const nickname = lang === "zh" ? blogger.nickname_cn : blogger.nickname_en;
               const styleTags = lang === "zh" ? blogger.style_tags_cn : blogger.style_tags_en;
-              const relatedProducts = findProducts(blogger.related_products).slice(0, 2);
+              const mainNote = (blogger.notes || [])[0];
+              const mainLook = mainNote
+                ? {
+                    image: mainNote.image,
+                    description_cn: mainNote.title_cn,
+                    description_en: mainNote.title_en,
+                    items: mainNote.items
+                  }
+                : null;
+              const otherNotes = (blogger.notes || []).slice(1, 3);
               return (
                 <div
                   key={blogger.id}
@@ -386,24 +389,15 @@ export default function Result() {
                       <Tag key={tag} label={tag} />
                     ))}
                   </div>
-                  <div className="flex gap-2">
-                    {(blogger.notes || []).slice(0, 3).map((note, idx) => (
-                      <img
-                        key={idx}
-                        src={note.image}
-                        alt=""
-                        className="w-14 h-14 rounded-lg object-cover border border-border-soft"
-                      />
-                    ))}
-                  </div>
-                  {relatedProducts.length > 0 && (
-                    <div className="flex gap-2 mt-1">
-                      {relatedProducts.map((product) => (
+                  {mainLook && <LookItems look={mainLook} productsCatalog={products} />}
+                  {otherNotes.length > 0 && (
+                    <div className="flex gap-2">
+                      {otherNotes.map((note, idx) => (
                         <img
-                          key={product.id}
-                          src={product.image}
+                          key={idx}
+                          src={note.image}
                           alt=""
-                          className="w-10 h-10 rounded-lg object-cover border border-border-soft"
+                          className="w-14 h-14 rounded-lg object-cover border border-border-soft"
                         />
                       ))}
                     </div>
@@ -418,7 +412,7 @@ export default function Result() {
       <section>
         <h3 className="font-display font-semibold text-lg text-text-primary mb-6">
           {t("similar_stars")}
-          <span className="hand-note text-base ml-3 rotate-[2deg] inline-block">* 明星同款</span>
+          <span className="hand-note text-base ml-3 rotate-[2deg] inline-block">* {t("look_price_note")}</span>
         </h3>
         {topStars.length === 0 ? (
           <EmptyState />
@@ -427,7 +421,6 @@ export default function Result() {
             {topStars.map((star, i) => {
               const name = lang === "zh" ? star.name_cn : star.name_en;
               const look = (star.looks || [])[0];
-              const relatedProducts = findProducts(star.related_products).slice(0, 2);
               return (
                 <div
                   key={star.id}
@@ -441,21 +434,7 @@ export default function Result() {
                     <p className="font-medium text-sm">{name}</p>
                     <span className="ml-auto text-brand text-sm font-semibold">{star.score}%</span>
                   </div>
-                  {look && (
-                    <img src={look.image} alt="" className="w-full h-32 object-cover rounded-lg" />
-                  )}
-                  {relatedProducts.length > 0 && (
-                    <div className="flex gap-2">
-                      {relatedProducts.map((product) => (
-                        <img
-                          key={product.id}
-                          src={product.image}
-                          alt=""
-                          className="w-10 h-10 rounded-lg object-cover border border-border-soft"
-                        />
-                      ))}
-                    </div>
-                  )}
+                  {look && <LookItems look={look} productsCatalog={products} />}
                 </div>
               );
             })}
@@ -528,7 +507,8 @@ export default function Result() {
                 bloggers: topBloggers,
                 products: recommendedProducts,
                 huangli: todayHuangli,
-                styles: quizAnswers.styles
+                styles: quizAnswers.styles,
+                outfit: outfitSet
               })
             );
             setZineSaved(false);

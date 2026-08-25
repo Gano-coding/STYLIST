@@ -1,5 +1,5 @@
 import { useApp } from "../context/AppContext";
-import { getPrice } from "../utils/productFilter";
+import { getPrice, getMemberPrice } from "../utils/productFilter";
 import ColorPatternIcon from "./ColorPatternIcon";
 import Tag from "./Tag";
 
@@ -151,6 +151,8 @@ export default function LookbookMagazine({ lookbook }) {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
               {products.map((product) => {
                 const price = getPrice(product, region);
+                const member = getMemberPrice(product, region);
+                const hasDiscount = member.amount < price.amount;
                 return (
                   <div key={product.id} className="bg-card-white border border-riso-navy/60 rounded-lg overflow-hidden">
                     <img
@@ -162,9 +164,17 @@ export default function LookbookMagazine({ lookbook }) {
                     <div className="p-2">
                       <p className="text-[10px] text-text-secondary">{pick(product.brand_cn, product.brand_en)}</p>
                       <p className="text-xs font-medium line-clamp-1">{pick(product.title_cn, product.title_en)}</p>
-                      <p className="text-xs text-brand font-semibold mt-0.5">
-                        {price.symbol}
-                        {price.amount}
+                      <p className="text-xs mt-0.5 flex items-baseline gap-1 flex-wrap">
+                        {hasDiscount && (
+                          <s className="text-text-secondary">
+                            {price.symbol}
+                            {price.amount}
+                          </s>
+                        )}
+                        <span className="text-brand font-semibold">
+                          {member.symbol}
+                          {member.amount}
+                        </span>
                       </p>
                     </div>
                   </div>

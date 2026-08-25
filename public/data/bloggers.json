@@ -2,120 +2,184 @@
   {
     "id": "b001",
     "nickname_cn": "小柚穿搭日记", "nickname_en": "YouziStyle",
-    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400",
+    "avatar": "/images/bloggers/b001-avatar.jpg",
     "intro_cn": "162cm通勤穿搭博主，专注职场简约风格分享。",
     "intro_en": "162cm office wear blogger focused on minimalist workplace style.",
     "height": 162, "weight": 48,
     "body_type_cn": "梨形", "body_type_en": "Pear",
     "style_tags_cn": ["静奢风", "格雷系"], "style_tags_en": ["Quiet Luxury", "Grey Core"],
     "notes": [
-      { "title_cn": "周一开会穿搭", "title_en": "Monday Meeting Look", "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400", "likes": 1280, "url": "https://example.com/note/1" },
-      { "title_cn": "初秋西装搭配", "title_en": "Early Autumn Blazer", "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "likes": 980, "url": "https://example.com/note/2" }
+      {
+        "title_cn": "印花裙出街look", "title_en": "Printed Dress Street Look",
+        "image": "/images/bloggers/b001-note1.jpg", "likes": 1280, "url": "https://example.com/note/1",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b001-note1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/bloggers/b001-note1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/bloggers/b001-note1-feet.jpg", "product_id": "p009" }
+        ]
+      },
+      { "title_cn": "香芋紫针织衫", "title_en": "Lavender Knit at Cafe", "image": "/images/bloggers/b001-note2.jpg", "likes": 980, "url": "https://example.com/note/2" }
     ],
     "related_products": ["p001", "p006"]
   },
   {
     "id": "b002",
     "nickname_cn": "阿May的法式生活", "nickname_en": "MayFrenchLife",
-    "avatar": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=400",
+    "avatar": "/images/bloggers/b002-avatar.jpg",
     "intro_cn": "165cm法式风格爱好者，擅长用配饰点亮日常穿搭。",
     "intro_en": "165cm French style enthusiast, skilled at using accessories to elevate everyday looks.",
     "height": 165, "weight": 50,
     "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
     "style_tags_cn": ["法式", "芭蕾甜妹"], "style_tags_en": ["French", "Balletcore"],
     "notes": [
-      { "title_cn": "丝巾的十种绑法", "title_en": "10 Ways to Tie a Scarf", "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400", "likes": 2100, "url": "https://example.com/note/3" },
-      { "title_cn": "半身裙穿搭指南", "title_en": "Midi Skirt Styling Guide", "image": "https://images.unsplash.com/photo-1583496661160-fb5886a13d77?w=400", "likes": 1560, "url": "https://example.com/note/4" }
+      {
+        "title_cn": "奶茶裙配粉开衫", "title_en": "Beige Dress with Pink Cardigan",
+        "image": "/images/bloggers/b002-note1.jpg", "likes": 2100, "url": "https://example.com/note/3",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b002-note1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/bloggers/b002-note1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/bloggers/b002-note1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      { "title_cn": "焦糖吊带裙", "title_en": "Caramel Slip Dress", "image": "/images/bloggers/b002-note2.jpg", "likes": 1560, "url": "https://example.com/note/4" }
     ],
     "related_products": ["p007", "p011"]
   },
   {
     "id": "b003",
     "nickname_cn": "运动少女阿紫", "nickname_en": "SportyAzi",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
+    "avatar": "/images/bloggers/b003-avatar.jpg",
     "intro_cn": "170cm运动风穿搭达人，主打街头休闲混搭。",
     "intro_en": "170cm sporty style expert specializing in street casual mix-and-match.",
     "height": 170, "weight": 55,
     "body_type_cn": "运动形", "body_type_en": "Athletic",
     "style_tags_cn": ["复古运动", "松弛感"], "style_tags_en": ["Retro Sporty", "Effortless"],
     "notes": [
-      { "title_cn": "球鞋搭配牛仔裤", "title_en": "Sneakers with Denim", "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400", "likes": 1740, "url": "https://example.com/note/5" },
-      { "title_cn": "户外旅行穿搭", "title_en": "Outdoor Travel Outfit", "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400", "likes": 1320, "url": "https://example.com/note/6" }
+      {
+        "title_cn": "粉色运动套装", "title_en": "Pink Sports Set",
+        "image": "/images/bloggers/b003-note1.jpg", "likes": 1740, "url": "https://example.com/note/5",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b003-note1-top.jpg", "product_id": "p002" },
+          { "part": "bottom", "image": "/images/bloggers/b003-note1-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/bloggers/b003-note1-feet.jpg", "product_id": "p013" }
+        ]
+      },
+      { "title_cn": "粉色拉链运动衫", "title_en": "Pink Zip-Up Sportswear", "image": "/images/bloggers/b003-note2.jpg", "likes": 1320, "url": "https://example.com/note/6" }
     ],
     "related_products": ["p002", "p013"]
   },
   {
     "id": "b004",
     "nickname_cn": "复古猫小姐", "nickname_en": "VintageCatLady",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400",
+    "avatar": "/images/bloggers/b004-avatar.jpg",
     "intro_cn": "158cm复古风爱好者，偏爱做旧色调与古着单品。",
     "intro_en": "158cm vintage style lover who favors muted tones and thrifted pieces.",
     "height": 158, "weight": 46,
     "body_type_cn": "苹果形", "body_type_en": "Apple",
     "style_tags_cn": ["知识分子风", "格雷系"], "style_tags_en": ["Poetcore", "Grey Core"],
     "notes": [
-      { "title_cn": "古着开衫分享", "title_en": "Vintage Cardigan Share", "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "likes": 890, "url": "https://example.com/note/7" },
-      { "title_cn": "马丁靴穿搭合集", "title_en": "Combat Boots Lookbook", "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400", "likes": 1010, "url": "https://example.com/note/8" }
+      {
+        "title_cn": "白衬衫配阔腿裤", "title_en": "White Shirt with Wide Trousers",
+        "image": "/images/bloggers/b004-note1.jpg", "likes": 890, "url": "https://example.com/note/7",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b004-note1-top.jpg", "product_id": "p003" },
+          { "part": "bottom", "image": "/images/bloggers/b004-note1-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/bloggers/b004-note1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      { "title_cn": "荷叶边衬衫牛仔", "title_en": "Ruffle Blouse with Jeans", "image": "/images/bloggers/b004-note2.jpg", "likes": 1010, "url": "https://example.com/note/8" }
     ],
     "related_products": ["p009", "p014"]
   },
   {
     "id": "b005",
-    "nickname_cn": "辣妹小G", "nickname_en": "TrendyG",
-    "avatar": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=400",
-    "intro_cn": "168cm辣妹风穿搭博主，热衷金属配饰与大胆色彩。",
-    "intro_en": "168cm trendy style blogger passionate about metallic accents and bold colors.",
+    "nickname_cn": "辣妹小G", "nickname_en": "HotGirlG",
+    "avatar": "/images/bloggers/b005-avatar.jpg",
+    "intro_cn": "168cm辣妹风玩家，爱大胆配色与金属配饰。",
+    "intro_en": "168cm trendy girl who loves bold colors and metallic accessories.",
     "height": 168, "weight": 52,
-    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
+    "body_type_cn": "直筒形", "body_type_en": "Rectangle",
     "style_tags_cn": ["辣妹", "复古运动"], "style_tags_en": ["Trendy", "Retro Sporty"],
     "notes": [
-      { "title_cn": "夜店造型分享", "title_en": "Night Out Look", "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400", "likes": 2450, "url": "https://example.com/note/9" },
-      { "title_cn": "金属耳环搭配", "title_en": "Metal Earrings Styling", "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400", "likes": 1180, "url": "https://example.com/note/10" }
+      {
+        "title_cn": "白色吊带裙活动look", "title_en": "White Slip Dress Event Look",
+        "image": "/images/bloggers/b005-note1.jpg", "likes": 2350, "url": "https://example.com/note/9",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b005-note1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/bloggers/b005-note1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/bloggers/b005-note1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      { "title_cn": "浅蓝连衣裙度假look", "title_en": "Light Blue Vacation Dress", "image": "/images/bloggers/b005-note2.jpg", "likes": 1890, "url": "https://example.com/note/10" }
     ],
-    "related_products": ["p012", "p009"]
+    "related_products": ["p008", "p012"]
   },
   {
     "id": "b006",
-    "nickname_cn": "职场丽人Vivian", "nickname_en": "OfficeVivian",
-    "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
-    "intro_cn": "167cm职场穿搭博主，主打高级质感通勤look。",
-    "intro_en": "167cm workplace fashion blogger focused on sophisticated office looks.",
-    "height": 167, "weight": 53,
-    "body_type_cn": "长方形", "body_type_en": "Rectangle",
+    "nickname_cn": "职场丽人Vivian", "nickname_en": "OfficeLadyVivian",
+    "avatar": "/images/bloggers/b006-avatar.jpg",
+    "intro_cn": "167cm外企白领，分享高级感职场搭配。",
+    "intro_en": "167cm corporate professional sharing sophisticated office outfits.",
+    "height": 167, "weight": 51,
+    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
     "style_tags_cn": ["静奢风", "法式"], "style_tags_en": ["Quiet Luxury", "French"],
     "notes": [
-      { "title_cn": "商务包穿搭", "title_en": "Business Bag Styling", "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400", "likes": 1670, "url": "https://example.com/note/11" },
-      { "title_cn": "阔腿裤搭配", "title_en": "Wide Leg Pants Outfit", "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400", "likes": 1340, "url": "https://example.com/note/12" }
+      {
+        "title_cn": "印花西装通勤look", "title_en": "Printed Blazer Office Look",
+        "image": "/images/bloggers/b006-note1.jpg", "likes": 1420, "url": "https://example.com/note/11",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b006-note1-top.jpg", "product_id": "p001" },
+          { "part": "bottom", "image": "/images/bloggers/b006-note1-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/bloggers/b006-note1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      { "title_cn": "灰卫衣配法棍包", "title_en": "Grey Sweatshirt with Baguette Bag", "image": "/images/bloggers/b006-note2.jpg", "likes": 1120, "url": "https://example.com/note/12" }
     ],
     "related_products": ["p006", "p010"]
   },
   {
     "id": "b007",
-    "nickname_cn": "甜心小柔", "nickname_en": "SweetRou",
-    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400",
-    "intro_cn": "160cm甜美系穿搭博主，专注约会look分享。",
-    "intro_en": "160cm sweet style blogger focused on date-night looks.",
+    "nickname_cn": "甜心小柔", "nickname_en": "SweetieRou",
+    "avatar": "/images/bloggers/b007-avatar.jpg",
+    "intro_cn": "160cm甜美系博主，蝴蝶结与碎花是本命。",
+    "intro_en": "160cm sweet-style blogger, bows and florals are her signature.",
     "height": 160, "weight": 47,
-    "body_type_cn": "沙漏形", "body_type_en": "Hourglass",
+    "body_type_cn": "梨形", "body_type_en": "Pear",
     "style_tags_cn": ["芭蕾甜妹", "法式"], "style_tags_en": ["Balletcore", "French"],
     "notes": [
-      { "title_cn": "玛丽珍鞋合集", "title_en": "Mary Jane Shoes Collection", "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400", "likes": 1920, "url": "https://example.com/note/13" },
-      { "title_cn": "碎花裙穿搭", "title_en": "Floral Dress Outfit", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400", "likes": 1450, "url": "https://example.com/note/14" }
+      {
+        "title_cn": "蓝色套装海边look", "title_en": "Blue Set by the Sea",
+        "image": "/images/bloggers/b007-note1.jpg", "likes": 2680, "url": "https://example.com/note/13",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b007-note1-top.jpg", "product_id": "p002" },
+          { "part": "bottom", "image": "/images/bloggers/b007-note1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/bloggers/b007-note1-feet.jpg", "product_id": "p013" }
+        ]
+      },
+      { "title_cn": "精灵纱裙写真", "title_en": "Fairy Tulle Dress Shoot", "image": "/images/bloggers/b007-note2.jpg", "likes": 1980, "url": "https://example.com/note/14" }
     ],
-    "related_products": ["p008", "p007"]
+    "related_products": ["p007", "p008"]
   },
   {
     "id": "b008",
-    "nickname_cn": "极简女孩阿关", "nickname_en": "MinimalGuan",
-    "avatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=400",
-    "intro_cn": "163cm极简风穿搭博主，坚持基础款与低饱和色调。",
-    "intro_en": "163cm minimalist style blogger committed to basics and muted tones.",
+    "nickname_cn": "极简女孩阿关", "nickname_en": "MinimalGirlGuan",
+    "avatar": "/images/bloggers/b008-avatar.jpg",
+    "intro_cn": "163cm极简主义，衣柜只有20件基础款。",
+    "intro_en": "163cm minimalist with only 20 basic pieces in her wardrobe.",
     "height": 163, "weight": 49,
-    "body_type_cn": "长方形", "body_type_en": "Rectangle",
+    "body_type_cn": "直筒形", "body_type_en": "Rectangle",
     "style_tags_cn": ["格雷系", "松弛感"], "style_tags_en": ["Grey Core", "Effortless"],
     "notes": [
-      { "title_cn": "基础款购物清单", "title_en": "Basics Shopping List", "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400", "likes": 1080, "url": "https://example.com/note/15" },
-      { "title_cn": "针织开衫穿搭", "title_en": "Knit Cardigan Outfit", "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400", "likes": 940, "url": "https://example.com/note/16" }
+      {
+        "title_cn": "全黑设计感look", "title_en": "All-Black Statement Look",
+        "image": "/images/bloggers/b008-note1.jpg", "likes": 1150, "url": "https://example.com/note/15",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b008-note1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/bloggers/b008-note1-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/bloggers/b008-note1-feet.jpg", "product_id": "p009" }
+        ]
+      },
+      { "title_cn": "白西装配帆布鞋", "title_en": "White Blazer with Canvas Shoes", "image": "/images/bloggers/b008-note2.jpg", "likes": 940, "url": "https://example.com/note/16" }
     ],
     "related_products": ["p003", "p014"]
   }

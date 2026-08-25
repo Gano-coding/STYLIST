@@ -7,7 +7,8 @@ import TodayHuangliCard from "../components/TodayHuangliCard";
 import StylistPanda from "../components/StylistPanda";
 import { getTodayHuangli } from "../utils/huangli";
 import { fallbackHuangli } from "../data/fallback";
-import pandaAvatar from "../assets/panda-avatar.png";
+import { withBase } from "../utils/asset";
+import pandaAvatar from "../assets/panda-avatar.webp";
 
 export default function Home() {
   const { t, showToast } = useApp();
@@ -19,7 +20,7 @@ export default function Home() {
   useEffect(() => {
     let failed = false;
 
-    fetch("/data/huangli.json")
+    fetch(withBase("/data/huangli.json"))
       .then((res) => (res.ok ? res.json() : Promise.reject()))
       .then(setHuangliList)
       .catch(() => {

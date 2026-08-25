@@ -5,6 +5,7 @@ export const i18n = {
     today_huangli: "今日黄历穿搭", lucky_colors: "宜穿色", avoid_colors: "忌穿色", view_full_guide: "查看完整7日指南",
     q1: "你的身高是多少？", q2: "你的体重范围？", q3: "你的日常风格更接近？（最多选2个）", q4: "你最常出现的场景？", q5: "如果只能选一双鞋，你会选？",
     q6: "你的体型更接近哪一种？", q7: "你的肤色季型更接近？",
+    q_gender: "你想看谁穿的衣服？", q_age: "你的年龄段是？",
     result_title: "你是", match_rate: "匹配度", similar_bloggers: "相似身材博主推荐", similar_stars: "与你风格相似的明星",
     magazine_ref: "时尚杂志造型参考", get_the_look: "国货推荐", retake_quiz: "重新测试", go_shop: "去商城逛逛",
     save_moodboard: "保存为手账", exporting: "正在生成手账...", export_done: "手账已保存到下载",
@@ -49,7 +50,14 @@ export const i18n = {
     kb_body: "体型建议", kb_season: "季型色彩", kb_style: "风格公式", kb_scene: "场景贴士",
     kb_recommend: "推荐", kb_avoid: "避开", kb_formula: "穿搭公式", kb_core_items: "核心单品",
     kb_suitable: "适合色", kb_avoid_colors: "避雷色", kb_requirements: "要点",
-    kb_note: "* 来自穿搭知识库"
+    kb_note: "* 来自穿搭知识库",
+    outfit_guide_title: "以角色为原型的全套穿搭指南",
+    outfit_proto_note: "原型参考",
+    full_set_plan: "全套商城采购方案",
+    original_price_label: "原价",
+    member_price_label: "会员订阅价",
+    save_label: "立省",
+    look_price_note: "明星/博主同款，点击单品直达商城"
   },
   en: {
     nav_home: "Home", nav_quiz: "Quiz", nav_huangli: "Almanac", nav_shop: "Shop", nav_lookbook: "My Lookbook",
@@ -57,6 +65,7 @@ export const i18n = {
     today_huangli: "Today's Almanac Style", lucky_colors: "Lucky Colors", avoid_colors: "Avoid Colors", view_full_guide: "View 7-Day Guide",
     q1: "What is your height?", q2: "What is your weight range?", q3: "Which style do you prefer? (max 2)", q4: "Where do you usually go?", q5: "If you could only choose one pair of shoes...",
     q6: "Which body shape is closest to yours?", q7: "Which color season suits you best?",
+    q_gender: "Whose outfits are you looking for?", q_age: "What is your age range?",
     result_title: "You are", match_rate: "Match Rate", similar_bloggers: "Similar Bloggers", similar_stars: "Similar Celebrities",
     magazine_ref: "Magazine Inspiration", get_the_look: "Get the Look", retake_quiz: "Retake Quiz", go_shop: "Shop Now",
     save_moodboard: "Save as Moodboard", exporting: "Creating moodboard...", export_done: "Moodboard saved to downloads",
@@ -101,6 +110,13 @@ export const i18n = {
     kb_body: "Body Shape", kb_season: "Color Season", kb_style: "Style Formula", kb_scene: "Scene Tips",
     kb_recommend: "Recommended", kb_avoid: "Avoid", kb_formula: "Formula", kb_core_items: "Core Items",
     kb_suitable: "Your Colors", kb_avoid_colors: "Colors to Avoid", kb_requirements: "Key Points",
-    kb_note: "* From the style knowledge base"
+    kb_note: "* From the style knowledge base",
+    outfit_guide_title: "Full Outfit Inspired by Your Character",
+    outfit_proto_note: "Inspired by",
+    full_set_plan: "Full-set shopping plan",
+    original_price_label: "Original",
+    member_price_label: "Member price",
+    save_label: "Save",
+    look_price_note: "Celebrity/blogger lookalikes — tap an item to shop"
   }
 };

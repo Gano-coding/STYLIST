@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import { useApp } from "../context/AppContext";
 import LanguageSwitcher from "./LanguageSwitcher";
 import RegionSwitcher from "./RegionSwitcher";
-import pandaLogo from "../assets/panda-avatar.png";
+import pandaLogo from "../assets/panda-avatar.webp";
 
 const navItems = [
   { to: "/", key: "nav_home" },

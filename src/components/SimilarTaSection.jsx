@@ -10,6 +10,7 @@ import {
   fallbackCharacters,
   fallbackLocals,
 } from "../data/fallback";
+import { withBase, fixAssetPaths } from "../utils/asset";
 
 const TABS = [
   { key: "star", i18n: "tab_star" },
@@ -26,8 +27,9 @@ const SOURCES = {
 };
 
 function fetchWithFallback(url, fallback) {
-  return fetch(url)
+  return fetch(withBase(url))
     .then((res) => (res.ok ? res.json() : Promise.reject()))
+    .then(fixAssetPaths)
     .catch(() => fallback);
 }
 

@@ -4,6 +4,7 @@ import ProductCard from "../components/ProductCard";
 import EmptyState from "../components/EmptyState";
 import { filterProducts } from "../utils/productFilter";
 import { fallbackProducts } from "../data/fallback";
+import { withBase } from "../utils/asset";
 
 const CATEGORIES = [
   { value: "all", labelKey: "all_category" },
@@ -21,7 +22,7 @@ export default function Shop() {
   const [styleTag, setStyleTag] = useState("");
 
   useEffect(() => {
-    fetch("/data/products.json")
+    fetch(withBase("/data/products.json"))
       .then((res) => (res.ok ? res.json() : Promise.reject()))
       .then((data) => {
         setProducts(data);

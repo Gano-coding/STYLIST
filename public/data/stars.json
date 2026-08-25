@@ -6,8 +6,26 @@
     "height": 165, "weight": 48,
     "style_tags_cn": ["静奢风", "法式"], "style_tags_en": ["Quiet Luxury", "French"],
     "looks": [
-      { "image": "/images/stars/s001-zhouyutong-look1.jpg", "description_cn": "活动金色礼服造型", "description_en": "Gold gown event look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
-      { "image": "/images/stars/s001-zhouyutong-look2.jpg", "description_cn": "贝雷帽复古造型", "description_en": "Beret vintage look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      {
+        "image": "/images/stars/s001-zhouyutong-look1.jpg",
+        "description_cn": "活动金色礼服造型", "description_en": "Gold gown event look",
+        "style_tags_cn": ["法式"], "style_tags_en": ["French"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s001-zhouyutong-look1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s001-zhouyutong-look1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s001-zhouyutong-look1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      {
+        "image": "/images/stars/s001-zhouyutong-look2.jpg",
+        "description_cn": "贝雷帽复古造型", "description_en": "Beret vintage look",
+        "style_tags_cn": ["法式"], "style_tags_en": ["French"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s001-zhouyutong-look2-top.jpg", "product_id": "p003" },
+          { "part": "bottom", "image": "/images/stars/s001-zhouyutong-look2-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s001-zhouyutong-look2-feet.jpg", "product_id": "p009" }
+        ]
+      }
     ],
     "related_products": ["p001", "p010"]
   },
@@ -18,8 +36,26 @@
     "height": 160, "weight": 45,
     "style_tags_cn": ["芭蕾甜妹", "辣妹"], "style_tags_en": ["Balletcore", "Trendy"],
     "looks": [
-      { "image": "/images/stars/s002-zhaolusi-look1.jpg", "description_cn": "黑色亮片裙造型", "description_en": "Black sequin dress look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
-      { "image": "/images/stars/s002-zhaolusi-look2.jpg", "description_cn": "户外蝴蝶结造型", "description_en": "Outdoor bow look", "style_tags_cn": ["芭蕾甜妹"], "style_tags_en": ["Balletcore"] }
+      {
+        "image": "/images/stars/s002-zhaolusi-look1.jpg",
+        "description_cn": "黑色亮片裙造型", "description_en": "Black sequin dress look",
+        "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s002-zhaolusi-look1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s002-zhaolusi-look1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s002-zhaolusi-look1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      {
+        "image": "/images/stars/s002-zhaolusi-look2.jpg",
+        "description_cn": "户外蝴蝶结造型", "description_en": "Outdoor bow look",
+        "style_tags_cn": ["芭蕾甜妹"], "style_tags_en": ["Balletcore"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s002-zhaolusi-look2-top.jpg", "product_id": "p002" },
+          { "part": "bottom", "image": "/images/stars/s002-zhaolusi-look2-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s002-zhaolusi-look2-feet.jpg", "product_id": "p013" }
+        ]
+      }
     ],
     "related_products": ["p008", "p012"]
   },
@@ -30,8 +66,26 @@
     "height": 168, "weight": 50,
     "style_tags_cn": ["复古运动", "辣妹"], "style_tags_en": ["Retro Sporty", "Trendy"],
     "looks": [
-      { "image": "/images/stars/s003-liuyuxin-look1.jpg", "description_cn": "射箭运动造型", "description_en": "Archery sporty look", "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"] },
-      { "image": "/images/stars/s003-liuyuxin-look2.jpg", "description_cn": "舞台流苏外套造型", "description_en": "Stage fringed jacket look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] }
+      {
+        "image": "/images/stars/s003-liuyuxin-look1.jpg",
+        "description_cn": "射箭运动造型", "description_en": "Archery sporty look",
+        "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s003-liuyuxin-look1-top.jpg", "product_id": "p002" },
+          { "part": "bottom", "image": "/images/stars/s003-liuyuxin-look1-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s003-liuyuxin-look1-feet.jpg", "product_id": "p013" }
+        ]
+      },
+      {
+        "image": "/images/stars/s003-liuyuxin-look2.jpg",
+        "description_cn": "舞台流苏外套造型", "description_en": "Stage fringed jacket look",
+        "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s003-liuyuxin-look2-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s003-liuyuxin-look2-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s003-liuyuxin-look2-feet.jpg", "product_id": "p009" }
+        ]
+      }
     ],
     "related_products": ["p009", "p013"]
   },
@@ -42,8 +96,26 @@
     "height": 172, "weight": 60,
     "style_tags_cn": ["复古运动", "松弛感"], "style_tags_en": ["Retro Sporty", "Effortless"],
     "looks": [
-      { "image": "/images/stars/s004-guailing-look1.jpg", "description_cn": "冬奥领奖造型", "description_en": "Olympic podium look", "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"] },
-      { "image": "/images/stars/s004-guailing-look2.jpg", "description_cn": "巴黎看秀造型", "description_en": "Paris fashion show look", "style_tags_cn": ["松弛感"], "style_tags_en": ["Effortless"] }
+      {
+        "image": "/images/stars/s004-guailing-look1.jpg",
+        "description_cn": "冬奥领奖造型", "description_en": "Olympic podium look",
+        "style_tags_cn": ["复古运动"], "style_tags_en": ["Retro Sporty"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s004-guailing-look1-top.jpg", "product_id": "p004" },
+          { "part": "bottom", "image": "/images/stars/s004-guailing-look1-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s004-guailing-look1-feet.jpg", "product_id": "p013" }
+        ]
+      },
+      {
+        "image": "/images/stars/s004-guailing-look2.jpg",
+        "description_cn": "巴黎看秀造型", "description_en": "Paris fashion show look",
+        "style_tags_cn": ["松弛感"], "style_tags_en": ["Effortless"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s004-guailing-look2-top.jpg", "product_id": "p001" },
+          { "part": "bottom", "image": "/images/stars/s004-guailing-look2-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/stars/s004-guailing-look2-feet.jpg", "product_id": "p008" }
+        ]
+      }
     ],
     "related_products": ["p002", "p004"]
   },
@@ -54,8 +126,26 @@
     "height": 165, "weight": 49,
     "style_tags_cn": ["法式", "格雷系"], "style_tags_en": ["French", "Grey Core"],
     "looks": [
-      { "image": "/images/stars/s005-liushishi-look1.jpg", "description_cn": "软呢帽法式造型", "description_en": "Tweed hat French look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] },
-      { "image": "/images/stars/s005-liushishi-look2.jpg", "description_cn": "露肩黑裙活动造型", "description_en": "Off-shoulder black dress look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      {
+        "image": "/images/stars/s005-liushishi-look1.jpg",
+        "description_cn": "软呢帽法式造型", "description_en": "Tweed hat French look",
+        "style_tags_cn": ["法式"], "style_tags_en": ["French"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s005-liushishi-look1-top.jpg", "product_id": "p003" },
+          { "part": "bottom", "image": "/images/stars/s005-liushishi-look1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s005-liushishi-look1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      {
+        "image": "/images/stars/s005-liushishi-look2.jpg",
+        "description_cn": "露肩黑裙活动造型", "description_en": "Off-shoulder black dress look",
+        "style_tags_cn": ["法式"], "style_tags_en": ["French"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s005-liushishi-look2-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s005-liushishi-look2-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/stars/s005-liushishi-look2-feet.jpg", "product_id": "p008" }
+        ]
+      }
     ],
     "related_products": ["p006", "p007"]
   },
@@ -66,8 +156,26 @@
     "height": 166, "weight": 50,
     "style_tags_cn": ["复古", "芭蕾甜妹"], "style_tags_en": ["Vintage", "Balletcore"],
     "looks": [
-      { "image": "/images/stars/s006-yangzi-look1.jpg", "description_cn": "牛仔外套综艺造型", "description_en": "Denim jacket variety look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "/images/stars/s006-yangzi-look2.jpg", "description_cn": "胸针黑西装造型", "description_en": "Pinned black blazer look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
+      {
+        "image": "/images/stars/s006-yangzi-look1.jpg",
+        "description_cn": "牛仔外套综艺造型", "description_en": "Denim jacket variety look",
+        "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s006-yangzi-look1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s006-yangzi-look1-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s006-yangzi-look1-feet.jpg", "product_id": "p013" }
+        ]
+      },
+      {
+        "image": "/images/stars/s006-yangzi-look2.jpg",
+        "description_cn": "胸针黑西装造型", "description_en": "Pinned black blazer look",
+        "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s006-yangzi-look2-top.jpg", "product_id": "p001" },
+          { "part": "bottom", "image": "/images/stars/s006-yangzi-look2-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/stars/s006-yangzi-look2-feet.jpg", "product_id": "p009" }
+        ]
+      }
     ],
     "related_products": ["p014", "p011"]
   },
@@ -78,8 +186,26 @@
     "height": 183, "weight": 68,
     "style_tags_cn": ["复古运动", "复古"], "style_tags_en": ["Retro Sporty", "Vintage"],
     "looks": [
-      { "image": "/images/stars/s007-wangyibo-look1.jpg", "description_cn": "格纹西装造型", "description_en": "Check suit look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] },
-      { "image": "/images/stars/s007-wangyibo-look2.jpg", "description_cn": "针织开衫舞台造型", "description_en": "Knit cardigan stage look", "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"] }
+      {
+        "image": "/images/stars/s007-wangyibo-look1.jpg",
+        "description_cn": "格纹西装造型", "description_en": "Check suit look",
+        "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s007-wangyibo-look1-top.jpg", "product_id": "p001" },
+          { "part": "bottom", "image": "/images/stars/s007-wangyibo-look1-bottom.jpg", "product_id": "p006" },
+          { "part": "feet", "image": "/images/stars/s007-wangyibo-look1-feet.jpg", "product_id": "p009" }
+        ]
+      },
+      {
+        "image": "/images/stars/s007-wangyibo-look2.jpg",
+        "description_cn": "针织开衫舞台造型", "description_en": "Knit cardigan stage look",
+        "style_tags_cn": ["复古"], "style_tags_en": ["Vintage"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s007-wangyibo-look2-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s007-wangyibo-look2-bottom.jpg", "product_id": "p005" },
+          { "part": "feet", "image": "/images/stars/s007-wangyibo-look2-feet.jpg", "product_id": "p013" }
+        ]
+      }
     ],
     "related_products": ["p009", "p002"]
   },
@@ -90,8 +216,26 @@
     "height": 168, "weight": 50,
     "style_tags_cn": ["辣妹", "法式"], "style_tags_en": ["Trendy", "French"],
     "looks": [
-      { "image": "/images/stars/s008-dilireba-look1.jpg", "description_cn": "黄色缎面礼服造型", "description_en": "Yellow satin gown look", "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"] },
-      { "image": "/images/stars/s008-dilireba-look2.jpg", "description_cn": "红色珠宝裙造型", "description_en": "Red jeweled dress look", "style_tags_cn": ["法式"], "style_tags_en": ["French"] }
+      {
+        "image": "/images/stars/s008-dilireba-look1.jpg",
+        "description_cn": "黄色缎面礼服造型", "description_en": "Yellow satin gown look",
+        "style_tags_cn": ["辣妹"], "style_tags_en": ["Trendy"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s008-dilireba-look1-top.jpg", "product_id": "p014" },
+          { "part": "bottom", "image": "/images/stars/s008-dilireba-look1-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s008-dilireba-look1-feet.jpg", "product_id": "p008" }
+        ]
+      },
+      {
+        "image": "/images/stars/s008-dilireba-look2.jpg",
+        "description_cn": "红色珠宝裙造型", "description_en": "Red jeweled dress look",
+        "style_tags_cn": ["法式"], "style_tags_en": ["French"],
+        "items": [
+          { "part": "top", "image": "/images/stars/s008-dilireba-look2-top.jpg", "product_id": "p003" },
+          { "part": "bottom", "image": "/images/stars/s008-dilireba-look2-bottom.jpg", "product_id": "p007" },
+          { "part": "feet", "image": "/images/stars/s008-dilireba-look2-feet.jpg", "product_id": "p008" }
+        ]
+      }
     ],
     "related_products": ["p012", "p008"]
   }
