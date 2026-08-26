@@ -333,10 +333,87 @@ body {
   outline-offset: 2px;
 }
 
+/* ——— 嘟嘟语音：说话均衡条（对齐思考三点配色） ——— */
+@keyframes voice-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.voice-bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 12px;
+}
+
+.voice-bars span {
+  width: 3px;
+  height: 12px;
+  border-radius: 2px;
+  transform-origin: center;
+  animation: voice-bar 0.9s ease-in-out infinite;
+}
+
+.voice-bars span:nth-child(1) { background: var(--color-riso-pink); animation-delay: 0s; }
+.voice-bars span:nth-child(2) { background: var(--color-riso-blue); animation-delay: 0.15s; }
+.voice-bars span:nth-child(3) { background: var(--color-riso-orange, #FF6B4A); animation-delay: 0.3s; }
+
+/* ——— 语音通话中：麦克风呼吸涟漪 ——— */
+@keyframes mic-ripple {
+  from { transform: scale(1); opacity: 0.7; }
+  to { transform: scale(1.45); opacity: 0; }
+}
+
+.mic-live {
+  position: relative;
+}
+
+.mic-live::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 2px solid var(--color-riso-pink);
+  animation: mic-ripple 1.2s ease-out infinite;
+  pointer-events: none;
+}
+
+/* ——— 嘟嘟说话中：头像轻轻呼吸（点头像可打断） ——— */
+@keyframes avatar-pulse {
+  0%, 100% { box-shadow: 0 0 0 2px var(--color-riso-pink); transform: scale(1); }
+  50% { box-shadow: 0 0 0 5px rgba(255, 72, 176, 0.35); transform: scale(1.05); }
+}
+
+.avatar-speaking {
+  animation: avatar-pulse 1s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ——— 首页专题：无缝循环滚动播放条 ——— */
+.marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: marquee-scroll linear infinite;
+}
+
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }

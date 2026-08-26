@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useApp } from "../context/AppContext";
+import { getStyleOptions, getShoeOptions } from "../data/quizOptions";
 
-const questions = [
+function getQuestions(quizAnswers) {
+  return [
   {
     id: "gender",
     titleKey: "q_gender",
@@ -54,18 +56,7 @@ const questions = [
     id: "styles",
     titleKey: "q3",
     type: "multi",
-    options: [
-      { value: "格雷系", label_cn: "格雷系", label_en: "Grey Core" },
-      { value: "静奢风", label_cn: "静奢风", label_en: "Quiet Luxury" },
-      { value: "松弛感", label_cn: "松弛感", label_en: "Effortless" },
-      { value: "新中式", label_cn: "新中式", label_en: "New Chinese" },
-      { value: "知识分子风", label_cn: "知识分子风", label_en: "Poetcore" },
-      { value: "芭蕾甜妹", label_cn: "芭蕾甜妹", label_en: "Balletcore" },
-      { value: "辣妹", label_cn: "辣妹", label_en: "Trendy" },
-      { value: "复古", label_cn: "复古", label_en: "Vintage" },
-      { value: "复古运动", label_cn: "复古运动", label_en: "Retro Sporty" },
-      { value: "法式", label_cn: "法式", label_en: "French" }
-    ]
+    options: getStyleOptions(quizAnswers.gender, quizAnswers.age)
   },
   {
     id: "scene",
@@ -83,13 +74,7 @@ const questions = [
     id: "shoe",
     titleKey: "q5",
     type: "single",
-    options: [
-      { value: "高跟鞋", label_cn: "高跟鞋", label_en: "Heels" },
-      { value: "运动鞋", label_cn: "运动鞋", label_en: "Sneakers" },
-      { value: "马丁靴", label_cn: "马丁靴", label_en: "Combat Boots" },
-      { value: "玛丽珍鞋", label_cn: "玛丽珍鞋", label_en: "Mary Janes" },
-      { value: "乐福鞋", label_cn: "乐福鞋", label_en: "Loafers" }
-    ]
+    options: getShoeOptions(quizAnswers.gender)
   },
   {
     id: "bodyType",
@@ -113,14 +98,22 @@ const questions = [
       { value: "autumn", label_cn: "秋季型 · 暖皮深发、眼睛深棕", label_en: "Autumn · warm tone, dark hair, deep brown eyes" },
       { value: "winter", label_cn: "冬季型 · 冷皮深发、对比强烈", label_en: "Winter · cool tone, dark hair, high contrast" }
     ]
+  },
+  {
+    id: "song",
+    titleKey: "q_song",
+    type: "text"
   }
-];
+  ];
+}
 
 export default function Quiz() {
   const { t, lang, quizAnswers, updateQuizAnswer } = useApp();
   const navigate = useNavigate();
   const [currentStep, setCurrentStep] = useState(0);
+  const [songInput, setSongInput] = useState(quizAnswers.song || "");
 
+  const questions = getQuestions(quizAnswers);
   const question = questions[currentStep];
   const isLastStep = currentStep === questions.length - 1;
 
@@ -162,6 +155,11 @@ export default function Quiz() {
     return quizAnswers[question.id] === value;
   };
 
+  const handleSongSubmit = () => {
+    updateQuizAnswer("song", songInput.trim());
+    goNext();
+  };
+
   const canGoNextMulti = question.type === "multi" && (quizAnswers.styles || []).length > 0;
 
   return (
@@ -178,7 +176,7 @@ export default function Quiz() {
       </h2>
 
       <div className="flex flex-col gap-3">
-        {question.options.map((option) => {
+        {(question.options || []).map((option) => {
           const label = lang === "zh" ? option.label_cn : option.label_en;
           const selected = isSelected(option.value);
           return (
@@ -198,6 +196,35 @@ export default function Quiz() {
           );
         })}
       </div>
+
+      {question.type === "text" && (
+        <div className="mt-6 flex flex-col gap-3">
+          <input
+            type="text"
+            value={songInput}
+            onChange={(e) => setSongInput(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") handleSongSubmit();
+            }}
+            placeholder={t("song_placeholder")}
+            className="w-full bg-card-white border border-border-soft rounded-xl px-4 py-3 text-text-primary placeholder:text-text-secondary focus:outline-none focus:border-brand transition-colors"
+          />
+          <button
+            type="button"
+            onClick={handleSongSubmit}
+            className="w-full rounded-lg px-4 py-3 font-medium transition-colors bg-brand hover:bg-brand-hover text-white btn-press"
+          >
+            {t("view_result")}
+          </button>
+          <button
+            type="button"
+            onClick={goNext}
+            className="w-full text-sm text-text-secondary hover:text-brand transition-colors"
+          >
+            {t("song_skip")}
+          </button>
+        </div>
+      )}
 
       {question.type === "multi" && (
         <button

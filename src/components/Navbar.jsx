@@ -10,6 +10,7 @@ const navItems = [
   { to: "/quiz", key: "nav_quiz" },
   { to: "/huangli", key: "nav_huangli" },
   { to: "/shop", key: "nav_shop" },
+  { to: "/xhs", key: "nav_xhs" },
   { to: "/lookbook", key: "nav_lookbook" }
 ];
 

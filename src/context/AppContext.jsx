@@ -25,7 +25,8 @@ const initialQuizAnswers = {
   scene: "",
   shoe: "",
   bodyType: "",
-  colorSeason: ""
+  colorSeason: "",
+  song: ""
 };
 
 export function AppProvider({ children }) {

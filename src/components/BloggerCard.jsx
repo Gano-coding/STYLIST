@@ -1,5 +1,6 @@
 import { useApp } from "../context/AppContext";
 import Tag from "./Tag";
+import pandaAvatar from "../assets/panda-avatar.webp";
 
 export default function BloggerCard({ blogger }) {
   const { lang } = useApp();
@@ -9,7 +10,7 @@ export default function BloggerCard({ blogger }) {
   return (
     <div className="rounded-xl card-shadow card-interactive bg-card-white p-4 flex flex-col gap-2">
       <div className="flex items-center gap-3">
-        <img src={blogger.avatar} alt={nickname} className="w-12 h-12 rounded-full object-cover" />
+        <img src={blogger.avatar || pandaAvatar} alt={nickname} className="w-12 h-12 rounded-full object-cover" />
         <div>
           <p className="font-medium text-sm">{nickname}</p>
           <p className="text-xs text-text-secondary">
@@ -30,7 +31,7 @@ export default function BloggerCard({ blogger }) {
           {blogger.notes.slice(0, 3).map((note, idx) => (
             <img
               key={idx}
-              src={note.image}
+              src={note.image || pandaAvatar}
               alt=""
               className="w-14 h-14 rounded-lg object-cover border border-border-soft"
             />

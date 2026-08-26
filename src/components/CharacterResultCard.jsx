@@ -10,6 +10,7 @@ export default function CharacterResultCard({ character, isMain }) {
   const name = lang === "zh" ? character.name_cn : character.name_en;
   const show = lang === "zh" ? character.show_cn : character.show_en;
   const description = lang === "zh" ? character.description_cn : character.description_en;
+  const humor = lang === "zh" ? character.humor_cn : character.humor_en;
 
   if (isMain) {
     return (
@@ -29,6 +30,12 @@ export default function CharacterResultCard({ character, isMain }) {
             <span className="text-accent">{renderStars(character.score)}</span>
           </div>
           <p className="text-text-primary text-sm leading-relaxed">{description}</p>
+          {humor && (
+            <p className="text-xs text-accent bg-accent/10 rounded-lg px-3 py-2 inline-flex items-start gap-1 w-fit">
+              <span>😂</span>
+              <span>{humor}</span>
+            </p>
+          )}
           <button
             type="button"
             onClick={() => console.log("share result", character.id)}

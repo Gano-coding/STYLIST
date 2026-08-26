@@ -5,8 +5,17 @@ import { useApp } from "../context/AppContext";
 import { usePandaDrop, useLetterStagger } from "../hooks/usePandaDrop";
 import TodayHuangliCard from "../components/TodayHuangliCard";
 import StylistPanda from "../components/StylistPanda";
+import MensCleanfitCard from "../components/MensCleanfitSection";
+import { TopicGrid } from "../components/TopicSection";
+import TopicCarousel from "../components/TopicCarousel";
 import { getTodayHuangli } from "../utils/huangli";
-import { fallbackHuangli } from "../data/fallback";
+import {
+  fallbackHuangli,
+  fallbackFashionWeekTopics,
+  fallbackDesireCityTopics,
+  fallbackConcertLookTopics,
+  fallbackSilverHairTopics
+} from "../data/fallback";
 import { withBase } from "../utils/asset";
 import pandaAvatar from "../assets/panda-avatar.webp";
 
@@ -103,6 +112,37 @@ export default function Home() {
       </div>
 
       <StylistPanda />
+
+      <TopicCarousel
+        interval={5000}
+        slides={[
+          <TopicGrid
+            key="fashion_week"
+            titleKey="fashion_week_title"
+            subtitleKey="fashion_week_subtitle"
+            items={fallbackFashionWeekTopics}
+          />,
+          <TopicGrid
+            key="desire_city"
+            titleKey="desire_city_title"
+            subtitleKey="desire_city_subtitle"
+            items={fallbackDesireCityTopics}
+          />,
+          <TopicGrid
+            key="concert_look"
+            titleKey="concert_look_title"
+            subtitleKey="concert_look_subtitle"
+            items={fallbackConcertLookTopics}
+          />,
+          <TopicGrid
+            key="silver_hair"
+            titleKey="silver_hair_title"
+            subtitleKey="silver_hair_subtitle"
+            items={fallbackSilverHairTopics}
+          />,
+          <MensCleanfitCard key="cleanfit" />
+        ]}
+      />
 
       {/* print colophon — zine imprint */}
       <div className="container-max px-4 pb-10">

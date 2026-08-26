@@ -1,9 +1,8 @@
-// 占位实现（Placeholder implementation）
-// 这是熊猫造型师 Agent 的假数据回复逻辑，基于关键词匹配返回预设话术。
-// 后续接入真实大模型 API 时，只需替换 getStylistReply 函数内部的实现
-// （例如改为调用后端 LLM 接口），保持函数签名
-// `export async function getStylistReply(text, lang)` 返回 Promise<string> 不变，
-// 调用方组件无需任何改动。
+// 嘟嘟对话回复逻辑：
+// 优先调用真实大模型（DeepSeek，经服务端代理转发以隐藏 API 密钥），
+// 代理不可用 / 超时 / 报错时自动降级为下方基于关键词匹配的本地话术，
+// 保证生产环境（GitHub Pages 纯静态）与离线环境下对话不中断。
+// 密钥申请与代理部署步骤见 server/chat-worker.js 注释。
 
 const groups = [
   {
@@ -133,18 +132,80 @@ const fallbacks = {
   ]
 };
 
-export async function getStylistReply(text, lang = "zh") {
-  const normalized = (text || "").toLowerCase();
-  await new Promise((resolve) => setTimeout(resolve, 500 + Math.random() * 400));
+/* ——— 真实大模型接入（DeepSeek 经服务端代理） ——— */
 
+// 生产环境：构建时用 VITE_CHAT_PROXY_URL 指向 Cloudflare Worker（见 server/chat-worker.js）。
+// 本地开发：默认走 vite 的 /api/chat 转发（见 vite.config.js + server/deepseekChat.mjs）。
+const CHAT_PROXY_URL =
+  import.meta.env.VITE_CHAT_PROXY_URL ||
+  (import.meta.env.DEV ? "/api/chat" : "");
+
+const DUDU_SYSTEM_PROMPTS = {
+  zh:
+    "你是「嘟嘟」，Stylist 应用里的红熊猫 AI 造型师，性格软萌、热情，像朋友一样聊天。" +
+    "只聊穿搭、风格、购物与日常话题；用简洁、口语化、温暖的中文回答，控制在 2~4 句话以内。" +
+    "不要使用 Markdown、链接或 emoji，用自然的短句，偶尔带一点可爱的语气词。",
+  en:
+    "You are Dudu, a red panda AI stylist in the Stylist app — soft, warm and chatty like a friend. " +
+    "Only talk about fashion, style, shopping and everyday life; answer in short, casual, friendly English, 2-4 sentences max. " +
+    "No Markdown, links or emoji; use natural short sentences with a touch of cuteness."
+};
+
+/** 本地兜底：关键词匹配话术（无网络 / 无代理时的降级逻辑） */
+function keywordReply(text, lang = "zh") {
+  const normalized = (text || "").toLowerCase();
   const matched = groups.find((group) => group.keywords.some((k) => normalized.includes(k.toLowerCase())));
   if (matched) {
     const pool = matched[lang] || matched.zh;
     return pool[Math.floor(Math.random() * pool.length)];
   }
-
   const pool = fallbacks[lang] || fallbacks.zh;
   return pool[Math.floor(Math.random() * pool.length)];
+}
+
+/** 把聊天历史 + 当前输入整理成 DeepSeek 的 messages（跳过图片消息） */
+function buildMessages(history, text, lang) {
+  const messages = [{ role: "system", content: DUDU_SYSTEM_PROMPTS[lang] || DUDU_SYSTEM_PROMPTS.zh }];
+  (history || []).forEach((m) => {
+    if (!m || m.image || !m.text) return;
+    messages.push({ role: m.role === "user" ? "user" : "assistant", content: m.text });
+  });
+  messages.push({ role: "user", content: text });
+  return messages;
+}
+
+async function chatWithProxy(messages) {
+  if (!CHAT_PROXY_URL) throw new Error("no chat proxy configured");
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const res = await fetch(CHAT_PROXY_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages }),
+      signal: controller.signal
+    });
+    if (!res.ok) throw new Error(`chat proxy ${res.status}`);
+    const data = await res.json();
+    const reply = (data?.reply || "").trim();
+    if (!reply) throw new Error("empty reply");
+    return reply;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+export async function getStylistReply(text, lang = "zh", history = []) {
+  const normalized = (text || "").trim();
+  try {
+    if (CHAT_PROXY_URL) {
+      return await chatWithProxy(buildMessages(history, normalized, lang));
+    }
+  } catch (err) {
+    console.warn("[stylistAgent] 大模型不可用，降级为本地话术：", err);
+  }
+  await new Promise((resolve) => setTimeout(resolve, 500 + Math.random() * 400));
+  return keywordReply(normalized, lang);
 }
 
 export const quickReplies = {

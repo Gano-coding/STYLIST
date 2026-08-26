@@ -8,6 +8,7 @@ import Result from './pages/Result'
 import Huangli from './pages/Huangli'
 import Shop from './pages/Shop'
 import Lookbook from './pages/Lookbook'
+import XhsStudio from './pages/XhsStudio'
 import Privacy from './pages/Privacy'
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
           <Route path="/huangli" element={<Huangli />} />
           <Route path="/shop" element={<Shop />} />
           <Route path="/lookbook" element={<Lookbook />} />
+          <Route path="/xhs" element={<XhsStudio />} />
           <Route path="/privacy" element={<Privacy />} />
         </Routes>
       </main>

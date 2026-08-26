@@ -182,5 +182,47 @@
       { "title_cn": "白西装配帆布鞋", "title_en": "White Blazer with Canvas Shoes", "image": "/images/bloggers/b008-note2.jpg", "likes": 940, "url": "https://example.com/note/16" }
     ],
     "related_products": ["p003", "p014"]
+  },
+  {
+    "id": "b009",
+    "nickname_cn": "深夜徐老师", "nickname_en": "MidnightXu",
+    "avatar": "",
+    "intro_cn": "娱乐圈人脉博主，分享明星互动、穿搭造型与好物种草内容。",
+    "intro_en": "Lifestyle creator sharing celebrity encounters, styling looks, and product picks.",
+    "style_tags_cn": ["穿搭", "美妆好物"], "style_tags_en": ["Fashion Styling", "Beauty Picks"],
+    "notes": [
+      {
+        "title_cn": "审美提升课 ｜ 欧阳娜娜神级造型师来啦！#穿搭 #如果会穿搭是一种天赋#抖音时尚设计师大赛",
+        "title_en": "Style Class | Ouyang Nana's Top Stylist Joins In! #OOTD",
+        "image": "", "likes": 27000, "url": "https://www.douyin.com/video/7662356906674497769"
+      },
+      { "title_cn": "徐如蓝衣帽间roomtour，此女衣品极高！#徐如蓝 #穿搭#roomtour #第二代多维面膜",
+        "title_en": "Xu Rulan's Closet Room Tour, Impeccable Taste! #OOTD",
+        "image": "", "likes": 142000, "url": "https://www.douyin.com/video/7670467528725277878"
+      }
+    ],
+    "related_products": []
+  },
+  {
+    "id": "b010",
+    "nickname_cn": "彭高", "nickname_en": "Peng Gao",
+    "avatar": "/images/bloggers/b010-avatar.jpg",
+    "intro_cn": "生活方式博主，喜欢用一台DV记录海边与城市，穿衣偏爱干净利落的通勤质感。",
+    "intro_en": "Lifestyle creator who films the sea and city on a handheld camcorder, with a clean and refined take on everyday commute style.",
+    "style_tags_cn": ["简约通勤", "clean fit", "格雷系"], "style_tags_en": ["Clean Commute", "Clean Fit", "Grey Core"],
+    "notes": [
+      {
+        "title_cn": "咖啡店前的 clean fit｜深蓝衬衫叠白T+黑西裤", "title_en": "Clean Fit Before Café | Navy Layered Shirt + Black Trousers",
+        "image": "/images/bloggers/b010-note1.jpg", "likes": 8600, "url": "https://www.xiaohongshu.com/user/profile/6155d8fc0000000002022554",
+        "items": [
+          { "part": "top", "image": "/images/bloggers/b010-note1-top.jpg", "product_id": "pm013" },
+          { "part": "bottom", "image": "/images/bloggers/b010-note1-bottom.jpg", "product_id": "pm014" },
+          { "part": "feet", "image": "/images/products/pm015-shoes.jpg", "product_id": "pm015" },
+          { "part": "belt", "image": "/images/products/pm016-belt.jpg", "product_id": "pm016" }
+        ]
+      },
+      { "title_cn": "盐系通勤感", "title_en": "Salt-Style Commute Vibe", "image": "/images/bloggers/b010-note2.jpg", "likes": 5300, "url": "https://www.xiaohongshu.com/user/profile/6155d8fc0000000002022554" }
+    ],
+    "related_products": ["pm013", "pm014", "pm015", "pm016"]
   }
 ]

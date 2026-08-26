@@ -7,6 +7,7 @@ import PaperweightIcon from "../components/PaperweightIcon";
 import Tag from "../components/Tag";
 import EmptyState from "../components/EmptyState";
 import { matchCharacters, matchBloggers, matchStars } from "../utils/matching";
+import { matchSongStyle } from "../utils/songMatching";
 import { recommendProducts, filterProductsByDemo, buildOutfitSet } from "../utils/productFilter";
 import { getTodayHuangli } from "../utils/huangli";
 import AlmanacCard from "../components/AlmanacCard";
@@ -23,6 +24,7 @@ import {
 } from "../utils/knowledge";
 import { buildQuizLookbook, saveLookbookItem } from "../utils/lookbookGenerator";
 import LookbookModal from "../components/LookbookModal";
+import FamilyReportModal from "../components/FamilyReportModal";
 import {
   fallbackCharacters,
   fallbackBloggers,
@@ -33,6 +35,7 @@ import {
   fallbackKnowledge
 } from "../data/fallback";
 import { withBase, fixAssetPaths } from "../utils/asset";
+import pandaAvatar from "../assets/panda-avatar.webp";
 
 function parseRangeMidpoint(rangeStr) {
   if (!rangeStr) return 0;
@@ -73,6 +76,7 @@ export default function Result() {
   const [zine, setZine] = useState(null);
   const [zineSaved, setZineSaved] = useState(false);
   const [exporting, setExporting] = useState(false);
+  const [showFamilyReport, setShowFamilyReport] = useState(false);
   const boardRef = useRef(null);
 
   const exportMoodboard = async () => {
@@ -157,12 +161,16 @@ export default function Result() {
     return null;
   }
 
+  // 歌曲 → 风格匹配，并合入用户风格（去重），影响角色 / 博主 / 明星 / 商品推荐
+  const songMatch = matchSongStyle(quizAnswers.song);
+  const effectiveStyles = [...new Set([...(quizAnswers.styles || []), ...(songMatch?.style ? [songMatch.style] : [])])];
+
   const user = {
     height: parseRangeMidpoint(quizAnswers.height),
     weight: parseRangeMidpoint(quizAnswers.weight),
     gender: quizAnswers.gender,
     age: parseRangeMidpoint(quizAnswers.age),
-    styles: quizAnswers.styles || [],
+    styles: effectiveStyles,
     scene: quizAnswers.scene,
     shoe: quizAnswers.shoe,
     bodyTypeCn: getBodyTypeCn(quizAnswers.bodyType)
@@ -172,7 +180,7 @@ export default function Result() {
   const bodyAdvice = getBodyTypeAdvice(knowledge, quizAnswers.bodyType);
   const seasonAdvice = getSeasonAdvice(knowledge, quizAnswers.colorSeason);
   const sceneAdvice = getSceneAdvice(knowledge, quizAnswers.scene);
-  const styleAdvices = getStyleAdvices(knowledge, quizAnswers.styles);
+  const styleAdvices = getStyleAdvices(knowledge, effectiveStyles);
   const kbCtx = buildProductKnowledgeCtx({ bodyAdvice, seasonAdvice, styleAdvices });
 
   const topCharacters = matchCharacters(user, characters);
@@ -207,6 +215,21 @@ export default function Result() {
 
   return (
     <div ref={boardRef} data-moodboard className="container-max px-4 py-10 flex flex-col gap-12">
+      {songMatch && (
+        <section className="relative paper-sheet dash-frame p-4 md:p-5">
+          <p className="text-sm text-text-primary">
+            {lang === "zh" ? "最近在听" : "Loving"}
+            <span className="mx-1">「{quizAnswers.song}」</span>
+            {lang === "zh" ? "为你匹配到" : "matched you with"}
+            <span className="mx-1 font-semibold text-brand">{songMatch.style}</span>
+            <span className="text-text-secondary">
+              {lang === "zh" ? "风格 · " : " · "}
+              {lang === "zh" ? songMatch.mood_cn : songMatch.mood_en}
+            </span>
+          </p>
+        </section>
+      )}
+
       {topCharacters.length === 0 ? (
         <EmptyState />
       ) : (
@@ -359,7 +382,7 @@ export default function Result() {
               const mainNote = (blogger.notes || [])[0];
               const mainLook = mainNote
                 ? {
-                    image: mainNote.image,
+                    image: mainNote.image || pandaAvatar,
                     description_cn: mainNote.title_cn,
                     description_en: mainNote.title_en,
                     items: mainNote.items
@@ -375,7 +398,7 @@ export default function Result() {
                 >
                   <PaperweightIcon variant={i} className="absolute -top-4 left-1/2 -translate-x-1/2 w-16 rotate-[-2deg] z-10" />
                   <div className="flex items-center gap-3">
-                    <img src={blogger.avatar} alt={nickname} className="w-12 h-12 rounded-full object-cover" />
+                    <img src={blogger.avatar || pandaAvatar} alt={nickname} className="w-12 h-12 rounded-full object-cover" />
                     <div>
                       <p className="font-medium text-sm">{nickname}</p>
                       <p className="text-xs text-text-secondary">
@@ -395,7 +418,7 @@ export default function Result() {
                       {otherNotes.map((note, idx) => (
                         <img
                           key={idx}
-                          src={note.image}
+                          src={note.image || pandaAvatar}
                           alt=""
                           className="w-14 h-14 rounded-lg object-cover border border-border-soft"
                         />
@@ -430,7 +453,7 @@ export default function Result() {
                 >
                   <PaperweightIcon variant={i + 1} className="absolute -top-4 left-1/2 -translate-x-1/2 w-16 rotate-[3deg] z-10" />
                   <div className="flex items-center gap-3">
-                    <img src={star.avatar} alt={name} className="w-12 h-12 rounded-full object-cover" />
+                    <img src={star.avatar || pandaAvatar} alt={name} className="w-12 h-12 rounded-full object-cover" />
                     <p className="font-medium text-sm">{name}</p>
                     <span className="ml-auto text-brand text-sm font-semibold">{star.score}%</span>
                   </div>
@@ -545,7 +568,19 @@ export default function Result() {
         >
           {t("go_shop")}
         </button>
+        <button
+          type="button"
+          onClick={() => setShowFamilyReport(true)}
+          className="border-2 border-dashed border-brand text-brand rounded-lg px-6 py-3 font-medium transition-colors btn-press hover:bg-brand hover:text-white"
+          data-html2canvas-ignore="true"
+        >
+          {t("generate_family_report")}
+        </button>
       </div>
+
+      {showFamilyReport && (
+        <FamilyReportModal products={products} onClose={() => setShowFamilyReport(false)} />
+      )}
 
       {zine && (
         <LookbookModal
